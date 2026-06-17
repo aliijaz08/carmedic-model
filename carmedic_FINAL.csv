@@ -1,0 +1,976 @@
+brand,model,year,fuel,problem_type,solution,severity,parts_cost,labour_cost,total_cost
+Toyota,Hilux,2022,Diesel,Check Engine Light,Diagnostic Scan And Repairs,Moderate,26571.0,4689.0,31260.0
+MG,ZS EV,2024,Electric,Dead Battery,Battery Health Check & Module Replacement,Moderate,35235.9,6218.1,41454.0
+Hyundai,Tucson,2019,Petrol,Warning Lights,Inspection Service,Moderate,38716.65,6832.35,45549.0
+Honda,Vezel,2013,Hybrid,Battery Drainage,Battery Replacement,Minor,12478.0,2202.0,14680.0
+Suzuki,Mehran,2019,Petrol,Poor Fuel Economy,Fuel System Cleaning,Minor,8189.75,1445.25,9635.0
+Suzuki,Mehran,2019,Petrol,Dents And Scratches,Body Repair And Repaint,Minor,7125.55,1257.45,8383.0
+Suzuki,Cultus,2017,Petrol,Unusual Noise,Differential Repair,Minor,11550.65,2038.35,13589.0
+MG,HS,2021,Petrol,Misaligned Wheels,Tire Alignment,Minor,2644.35,466.65,3111.0
+Honda,Vezel,2021,Hybrid,Tire Damage,Tire Replacement,Moderate,34186.15,6032.85,40219.0
+Kia,Picanto,2020,Petrol,Engine Misfiring,Spark Plug Replacement,Minor,8868.05,1564.95,10433.0
+Suzuki,Alto,2016,Petrol,Check Engine Light,Diagnostic Scan,Minor,4598.5,811.5,5410.0
+Changan,Alsvin,2022,Petrol,Headlight Issues,Headlight Restoration,Minor,9545.5,1684.5,11230.0
+Toyota,Corolla,2020,Petrol,Fluid Leak,Fluid Replacement,Minor,6371.6,1124.4,7496.0
+Suzuki,Mehran,2015,Petrol,Tire Damage,Tire Replacement,Minor,3725.55,657.45,4383.0
+Suzuki,Mehran,2017,Petrol,Engine Overheating,Antifreeze Replacement,Moderate,30084.9,5309.1,35394.0
+Toyota,Fortuner,2022,Diesel,Poor Acceleration,Spark Plug Replacement,Moderate,20660.95,3646.05,24307.0
+Honda,BR-V,2024,Petrol,Check Engine Light,Diagnostic Scan And Repairs,Moderate,32637.45,5759.55,38397.0
+Honda,Civic,2010,Petrol,Transmission Issues,Transmission Fluid Change,Moderate,42027.4,7416.6,49444.0
+Toyota,Fortuner,2021,Diesel,Ac Not Cooling,Ac Repair,Moderate,25952.2,4579.8,30532.0
+Honda,Vezel,2016,Hybrid,Exhaust Issues,Exhaust Repair,Minor,6978.5,1231.5,8210.0
+Suzuki,WagonR,2017,Petrol,Misaligned Wheels,Wheel Alignment,Minor,12143.1,2142.9,14286.0
+Toyota,Fortuner,2022,Diesel,Headlight Issues,Headlight Restoration,Minor,5899.0,1041.0,6940.0
+Toyota,Hilux,2012,Diesel,Poor Acceleration,Spark Plug Replacement,Minor,11286.3,1991.7,13278.0
+Honda,Civic,2014,Petrol,Flickering Lights,Headlight Replacement,Minor,9445.2,1666.8,11112.0
+Hyundai,Elantra,2021,Petrol,Engine Overheating,Radiator Repair,Severe,93420.95,16486.05,109907.0
+Toyota,Corolla,2010,Petrol,Engine Overheating,Radiator Replacement,Moderate,15804.9,2789.1,18594.0
+Honda,City,2016,Petrol,Sticking Clutch,Clutch Repair,Severe,50107.5,8842.5,58950.0
+Honda,Vezel,2014,Hybrid,Transmission Issues,Transmission Fluid Replacement,Minor,12628.45,2228.55,14857.0
+Suzuki,Alto,2017,Petrol,Tire Wear,Tire Rotation,Minor,8535.7,1506.3,10042.0
+Honda,Vezel,2022,Hybrid,Steering Issues,Power Steering Service,Minor,7669.55,1353.45,9023.0
+Suzuki,Mehran,2017,Petrol,Unusual Noise,Differential Repair,Minor,4335.85,765.15,5101.0
+Suzuki,Cultus,2018,Petrol,Streaky Wipers,Wiper Replacement,Minor,8957.3,1580.7,10538.0
+MG,ZS EV,2022,Electric,Warning Lights,Inspection Service,Minor,10952.25,1932.75,12885.0
+Audi,e-tron,2020,Electric,Brake Wear,Brake Pad Replacement,Minor,11655.2,2056.8,13712.0
+Hyundai,Elantra,2010,Petrol,Body Damage,Body Repair,Minor,10926.75,1928.25,12855.0
+Toyota,Fortuner,2022,Diesel,Engine Overheating,Antifreeze Replacement,Severe,58871.85,10389.15,69261.0
+Suzuki,WagonR,2024,Petrol,Engine Overheating,Cooling System Flush,Moderate,32405.4,5718.6,38124.0
+Kia,Picanto,2017,Petrol,Steering Issues,Suspension Adjustment,Severe,68362.1,12063.9,80426.0
+Honda,Civic,2012,Petrol,Engine Overheating,Radiator Replacement,Moderate,20872.6,3683.4,24556.0
+Suzuki,WagonR,2017,Petrol,Engine Overheating,Check Coolant Level; Flush Radiator; Replace Thermostat.,Severe,53499.0,9441.0,62940.0
+Honda,City,2010,Petrol,Transmission Issues,Transmission Fluid Change,Severe,111333.0,19647.0,130980.0
+Suzuki,Alto,2014,Petrol,Engine Misfiring,Spark Plug Replacement,Minor,10574.0,1866.0,12440.0
+MG,ZS EV,2023,Electric,Tire Damage,Tire Replacement,Minor,3965.25,699.75,4665.0
+Toyota,Yaris,2014,Petrol,Headlight Issues,Headlight Restoration,Moderate,15517.6,2738.4,18256.0
+Kia,Sportage,2017,Petrol,Brake Wear,Inspect Pads/Rotors; Replace If Worn.,Severe,78438.85,13842.15,92281.0
+Toyota,Fortuner,2019,Diesel,Exhaust Issues,Exhaust Repair,Severe,117113.0,20667.0,137780.0
+Honda,City,2024,Petrol,Engine Misfiring,Spark Plug Replacement,Minor,5029.45,887.55,5917.0
+Honda,BR-V,2023,Petrol,Transmission Issues,Transmission Fluid Change,Moderate,15338.25,2706.75,18045.0
+Suzuki,Mehran,2013,Petrol,Rough Idling,Fuel Injector Cleaning,Moderate,24277.7,4284.3,28562.0
+Hyundai,Elantra,2013,Petrol,Oil Leak,Oil Filter Replacement,Moderate,24377.15,4301.85,28679.0
+MG,ZS EV,2024,Electric,Headlight Issues,Headlight Restoration,Minor,9327.05,1645.95,10973.0
+MG,HS,2022,Petrol,Body Damage,Body Repair,Minor,7908.4,1395.6,9304.0
+Honda,Vezel,2016,Hybrid,Transmission Issues,Transmission Fluid Replacement,Moderate,18042.95,3184.05,21227.0
+MG,ZS EV,2020,Electric,Unusual Noise,Belt Replacement,Minor,3972.05,700.95,4673.0
+Suzuki,Cultus,2021,Petrol,Exhaust Issues,Exhaust Repair,Minor,10735.5,1894.5,12630.0
+Toyota,Corolla,2012,Petrol,Engine Misfiring,Spark Plug Replacement,Minor,6108.95,1078.05,7187.0
+Suzuki,Alto,2020,Petrol,Brake Wear,Brake Pad Replacement,Minor,6460.85,1140.15,7601.0
+Toyota,Fortuner,2019,Diesel,Headlight Issues,Headlight Restoration,Minor,6748.15,1190.85,7939.0
+Toyota,Prius,2014,Hybrid,Engine Overheating,Cooling System Flush,Minor,5819.95,1027.05,6847.0
+Toyota,Yaris,2014,Petrol,Oil Leak,Oil Replacement,Minor,5912.6,1043.4,6956.0
+Changan,Alsvin,2023,Petrol,Tire Wear,Tire Rotation And Balancing,Minor,3319.25,585.75,3905.0
+Toyota,Hilux,2015,Diesel,Transmission Issues,Transmission Fluid Replacement,Moderate,17972.4,3171.6,21144.0
+Toyota,Yaris,2017,Petrol,Headlight Issues,Headlight Restoration,Moderate,18091.4,3192.6,21284.0
+Honda,BR-V,2019,Petrol,Tire Wear,Tire Rotation And Balancing,Minor,10176.2,1795.8,11972.0
+Suzuki,WagonR,2015,Petrol,Headlight Issues,Headlight Restoration,Minor,8828.95,1558.05,10387.0
+Hyundai,Elantra,2024,Petrol,Transmission Issues,Transmission Fluid Change,Minor,5432.35,958.65,6391.0
+Suzuki,Cultus,2021,Petrol,Transmission Issues,Transmission Fluid Change,Moderate,36247.4,6396.6,42644.0
+Hyundai,Elantra,2024,Petrol,Rough Idling,Fuel Injector Cleaning,Moderate,38994.6,6881.4,45876.0
+Toyota,Corolla,2017,Petrol,Warning Lights,Inspection Service,Minor,8515.3,1502.7,10018.0
+Suzuki,Alto,2017,Petrol,Exhaust Issues,Exhaust Repair,Minor,8698.9,1535.1,10234.0
+Changan,Alsvin,2021,Petrol,Steering Issues,Suspension Adjustment,Moderate,33291.1,5874.9,39166.0
+Kia,Picanto,2018,Petrol,Ac Not Cooling,Ac Repair,Moderate,41797.9,7376.1,49174.0
+Hyundai,Tucson,2011,Petrol,Oil Leak,Oil Replacement,Minor,12063.2,2128.8,14192.0
+Hyundai,Elantra,2024,Petrol,Body Damage,Body Repair,Minor,8704.0,1536.0,10240.0
+Suzuki,Cultus,2011,Petrol,Engine Overheating,Cooling System Flush,Moderate,38598.5,6811.5,45410.0
+Toyota,Hilux,2012,Diesel,Engine Misfiring,Spark Plug Replacement,Moderate,13164.8,2323.2,15488.0
+Suzuki,WagonR,2015,Petrol,Oil Leak,Oil Replacement,Minor,5295.5,934.5,6230.0
+MG,HS,2022,Petrol,Sticking Clutch,Clutch Repair,Moderate,38091.9,6722.1,44814.0
+Kia,Sportage,2023,Petrol,Headlight Issues,Headlight Restoration,Moderate,25267.95,4459.05,29727.0
+Toyota,Fortuner,2013,Diesel,Engine Misfiring,Diagnostic Scan,Moderate,41898.2,7393.8,49292.0
+Suzuki,Cultus,2023,Petrol,Exhaust Issues,Exhaust System Repair,Minor,10712.55,1890.45,12603.0
+Toyota,Fortuner,2018,Diesel,Oil Leak,Oil Replacement,Minor,6712.45,1184.55,7897.0
+Toyota,Fortuner,2018,Diesel,Misaligned Wheels,Wheel Alignment,Minor,2822.85,498.15,3321.0
+Hyundai,Tucson,2018,Petrol,Engine Overheating,Antifreeze Replacement,Severe,43319.4,7644.6,50964.0
+Kia,Sportage,2019,Petrol,Exhaust Issues,Exhaust Repair,Severe,65116.8,11491.2,76608.0
+MG,HS,2020,Petrol,Body Damage,Body Repair,Minor,5893.05,1039.95,6933.0
+Honda,Civic,2023,Petrol,Dents And Scratches,Body Repair And Repaint,Minor,6973.4,1230.6,8204.0
+Suzuki,WagonR,2024,Petrol,Headlight Issues,Headlight Restoration,Minor,4626.55,816.45,5443.0
+Kia,Picanto,2011,Petrol,Oil Leak,Oil Seal Replacement,Moderate,28486.9,5027.1,33514.0
+Hyundai,Tucson,2019,Petrol,Steering Issues,Suspension Adjustment,Moderate,19731.9,3482.1,23214.0
+Honda,BR-V,2018,Petrol,Steering Issues,Power Steering Service,Severe,81114.65,14314.35,95429.0
+Hyundai,Elantra,2013,Petrol,Brake Wear,Brake Pad Replacement,Moderate,21739.6,3836.4,25576.0
+Honda,City,2021,Petrol,Exhaust Issues,Exhaust Repair,Severe,109116.2,19255.8,128372.0
+Honda,City,2020,Petrol,Streaky Wipers,Wiper Replacement,Minor,4992.9,881.1,5874.0
+Toyota,Prius,2017,Hybrid,Engine Overheating,Cooling System Flush,Severe,77845.55,13737.45,91583.0
+Suzuki,Alto,2011,Petrol,Transmission Issues,Transmission Fluid Change,Moderate,16011.45,2825.55,18837.0
+Suzuki,WagonR,2015,Petrol,Brake Wear,Brake Pad Replacement,Severe,125446.4,22137.6,147584.0
+Suzuki,Alto,2022,Petrol,Oil Leak,Oil Seal Replacement,Minor,7537.8,1330.2,8868.0
+Kia,Sportage,2014,Petrol,Steering Issues,Power Steering Service,Severe,47729.2,8422.8,56152.0
+Toyota,Fortuner,2024,Diesel,Engine Overheating,Radiator Replacement,Minor,10880.85,1920.15,12801.0
+Honda,City,2021,Petrol,Warning Lights,Inspection Service,Minor,9384.85,1656.15,11041.0
+MG,ZS EV,2024,Electric,Headlight Issues,Headlight Restoration,Minor,4541.55,801.45,5343.0
+Toyota,Yaris,2020,Petrol,Body Damage,Body Repair,Minor,4351.15,767.85,5119.0
+Toyota,Prius,2019,Hybrid,Headlight Issues,Headlight Restoration,Moderate,19187.9,3386.1,22574.0
+Hyundai,Tucson,2024,Petrol,Oil Leak,Oil Filter Replacement,Moderate,28858.35,5092.65,33951.0
+Toyota,Corolla,2010,Petrol,Fluid Leak,Fluid Replacement,Minor,4265.3,752.7,5018.0
+Suzuki,Cultus,2017,Petrol,Streaky Wipers,Wiper Replacement,Minor,10015.55,1767.45,11783.0
+Toyota,Fortuner,2016,Diesel,Oil Leak,Oil Filter Replacement,Moderate,33767.1,5958.9,39726.0
+Suzuki,Mehran,2016,Petrol,Headlight Issues,Headlight Restoration,Moderate,35020.0,6180.0,41200.0
+MG,ZS EV,2020,Electric,Brake Wear,Brake Pad Replacement,Severe,125539.05,22153.95,147693.0
+Hyundai,Elantra,2018,Petrol,Brake Wear,Brake Replacement,Moderate,39065.15,6893.85,45959.0
+Kia,Sportage,2017,Petrol,Transmission Issues,Transmission Fluid Replacement,Minor,6426.0,1134.0,7560.0
+MG,HS,2020,Petrol,Headlight Issues,Headlight Restoration,Moderate,14032.65,2476.35,16509.0
+Hyundai,Elantra,2023,Petrol,Transmission Issues,Transmission Service,Minor,11577.0,2043.0,13620.0
+Suzuki,Mehran,2019,Petrol,Ac Not Cooling,Ac Repair,Minor,9457.95,1669.05,11127.0
+MG,HS,2019,Petrol,Tire Wear,Tire Rotation,Minor,11929.75,2105.25,14035.0
+Honda,BR-V,2018,Petrol,Headlight Issues,Headlight Restoration,Moderate,13141.85,2319.15,15461.0
+Hyundai,Elantra,2011,Petrol,Exhaust Issues,Exhaust System Repair,Minor,3887.05,685.95,4573.0
+MG,HS,2024,Petrol,Headlight Issues,Headlight Restoration,Minor,10376.8,1831.2,12208.0
+Toyota,Fortuner,2013,Diesel,Transmission Issues,Transmission Fluid Change,Minor,11973.1,2112.9,14086.0
+Suzuki,WagonR,2023,Petrol,Transmission Issues,Transmission Fluid Change,Minor,3728.1,657.9,4386.0
+Toyota,Corolla,2013,Petrol,Brake Wear,Brake Replacement,Moderate,42425.2,7486.8,49912.0
+Toyota,Prius,2014,Hybrid,Check Engine Light,Diagnostic Scan And Repairs,Moderate,38676.7,6825.3,45502.0
+Changan,Alsvin,2021,Petrol,Dead Battery,Battery Replacement,Moderate,16196.75,2858.25,19055.0
+MG,HS,2024,Petrol,Fluid Leak,Brake Fluid Replacement,Minor,5686.5,1003.5,6690.0
+Suzuki,Alto,2023,Petrol,Dead Battery,Battery Replacement,Moderate,26743.55,4719.45,31463.0
+Honda,City,2010,Petrol,Unusual Noise,Belt Replacement,Minor,7158.7,1263.3,8422.0
+Toyota,Prius,2017,Hybrid,Streaky Wipers,Wiper Replacement,Minor,6370.75,1124.25,7495.0
+Toyota,Corolla,2014,Petrol,Transmission Issues,Transmission Fluid Change,Minor,8092.85,1428.15,9521.0
+Suzuki,WagonR,2024,Petrol,Ac Not Cooling,Ac Repair,Severe,104309.45,18407.55,122717.0
+Toyota,Hilux,2019,Diesel,Brake Wear,Brake Replacement,Minor,3938.05,694.95,4633.0
+MG,ZS EV,2023,Electric,Warning Lights,Inspection Service,Minor,2589.95,457.05,3047.0
+Toyota,Fortuner,2016,Diesel,Misaligned Wheels,Wheel Alignment,Minor,11118.0,1962.0,13080.0
+Honda,City,2016,Petrol,Headlight Issues,Headlight Restoration,Moderate,34646.85,6114.15,40761.0
+Kia,Picanto,2010,Petrol,Tire Wear,Tire Rotation And Balancing,Minor,6598.55,1164.45,7763.0
+Toyota,Hilux,2021,Diesel,Tire Wear,Tire Rotation And Balancing,Minor,8699.75,1535.25,10235.0
+Toyota,Yaris,2011,Petrol,Check Engine Light,Diagnostic Scan,Moderate,29211.95,5155.05,34367.0
+Honda,City,2014,Petrol,Dents And Scratches,Body Repair And Repaint,Minor,10808.6,1907.4,12716.0
+Toyota,Fortuner,2022,Diesel,Misaligned Wheels,Wheel Alignment,Minor,5619.35,991.65,6611.0
+Toyota,Yaris,2023,Petrol,Engine Misfiring,Diagnostic Scan,Moderate,18888.7,3333.3,22222.0
+Suzuki,Alto,2014,Petrol,Tire Wear,Tire Rotation,Minor,7205.45,1271.55,8477.0
+Honda,Vezel,2023,Hybrid,Headlight Issues,Headlight Restoration,Moderate,31394.75,5540.25,36935.0
+Honda,City,2017,Petrol,Engine Overheating,Radiator Replacement,Minor,9498.75,1676.25,11175.0
+Suzuki,Cultus,2023,Petrol,Engine Misfiring,Timing Belt Replacement,Minor,10174.5,1795.5,11970.0
+Toyota,Yaris,2017,Petrol,Exhaust Issues,Exhaust System Repair,Minor,6969.15,1229.85,8199.0
+MG,ZS EV,2023,Electric,Headlight Issues,Headlight Restoration,Minor,11334.75,2000.25,13335.0
+Toyota,Yaris,2016,Petrol,Rough Idling,Fuel Injector Cleaning,Minor,10732.95,1894.05,12627.0
+Suzuki,Mehran,2016,Petrol,Steering Issues,Power Steering Service,Minor,4987.8,880.2,5868.0
+Honda,City,2021,Petrol,Body Damage,Body Repair,Minor,2571.25,453.75,3025.0
+Audi,e-tron,2020,Electric,Check Engine Light,Diagnostic Scan,Moderate,40854.4,7209.6,48064.0
+Toyota,Yaris,2015,Petrol,Dead Battery,Battery Replacement,Moderate,41052.45,7244.55,48297.0
+Kia,Picanto,2015,Petrol,Warning Lights,Inspection Service,Minor,3073.6,542.4,3616.0
+Hyundai,Tucson,2020,Petrol,Engine Misfiring,Spark Plug Replacement,Minor,3051.5,538.5,3590.0
+Toyota,Corolla,2018,Petrol,Transmission Issues,Transmission Fluid Change,Minor,11518.35,2032.65,13551.0
+Hyundai,Tucson,2015,Petrol,Engine Overheating,Check Coolant Level; Flush Radiator; Replace Thermostat.,Minor,9890.6,1745.4,11636.0
+Toyota,Hilux,2021,Diesel,Engine Overheating,Cooling System Flush,Severe,94314.3,16643.7,110958.0
+Kia,Sportage,2022,Petrol,Transmission Issues,Transmission Service,Severe,115028.8,20299.2,135328.0
+Kia,Sportage,2022,Petrol,Streaky Wipers,Wiper Replacement,Minor,5833.55,1029.45,6863.0
+Honda,BR-V,2023,Petrol,Oil Leak,Oil Replacement,Minor,11506.45,2030.55,13537.0
+Suzuki,Cultus,2011,Petrol,Transmission Issues,Transmission Fluid Replacement,Severe,120049.75,21185.25,141235.0
+Changan,Alsvin,2022,Petrol,Engine Overheating,Antifreeze Replacement,Severe,97546.0,17214.0,114760.0
+Toyota,Fortuner,2014,Diesel,Exhaust Issues,Exhaust Repair,Severe,103586.95,18280.05,121867.0
+Suzuki,Mehran,2019,Petrol,Engine Misfiring,Diagnostic Scan,Severe,116359.05,20533.95,136893.0
+Suzuki,Alto,2013,Petrol,Poor Fuel Economy,Fuel Filter Replacement,Minor,4773.6,842.4,5616.0
+Honda,Vezel,2020,Hybrid,Misaligned Wheels,Tire Alignment,Minor,7034.6,1241.4,8276.0
+Kia,Picanto,2011,Petrol,Headlight Issues,Headlight Restoration,Minor,12115.9,2138.1,14254.0
+Suzuki,Alto,2024,Petrol,Warning Lights,Inspection Service,Minor,11930.6,2105.4,14036.0
+Honda,City,2024,Petrol,Tire Damage,Tire Replacement,Moderate,18550.4,3273.6,21824.0
+Toyota,Corolla,2012,Petrol,Warning Lights,Inspection Service,Minor,3871.75,683.25,4555.0
+Kia,Sportage,2016,Petrol,Headlight Issues,Headlight Restoration,Moderate,40276.4,7107.6,47384.0
+Suzuki,Mehran,2017,Petrol,Unusual Noise,Differential Repair,Moderate,38701.35,6829.65,45531.0
+Kia,Picanto,2021,Petrol,Exhaust Issues,Exhaust System Repair,Minor,10538.3,1859.7,12398.0
+Toyota,Prius,2022,Hybrid,Body Damage,Body Repair,Minor,5676.3,1001.7,6678.0
+MG,ZS EV,2022,Electric,Warning Lights,Inspection Service,Moderate,14202.65,2506.35,16709.0
+Suzuki,WagonR,2020,Petrol,Headlight Issues,Headlight Restoration,Moderate,34357.0,6063.0,40420.0
+Toyota,Hilux,2014,Diesel,Warning Lights,Inspection Service,Minor,11918.7,2103.3,14022.0
+Suzuki,WagonR,2022,Petrol,Check Engine Light,Diagnostic Scan And Repairs,Moderate,26091.6,4604.4,30696.0
+MG,ZS EV,2020,Electric,Headlight Issues,Headlight Restoration,Moderate,30214.1,5331.9,35546.0
+MG,HS,2022,Petrol,Headlight Issues,Headlight Restoration,Minor,5069.4,894.6,5964.0
+Toyota,Yaris,2012,Petrol,Poor Fuel Economy,Fuel Filter Replacement,Minor,4981.0,879.0,5860.0
+Kia,Sportage,2024,Petrol,Battery Drainage,Battery Replacement,Minor,3145.0,555.0,3700.0
+Changan,Alsvin,2021,Petrol,Exhaust Issues,Exhaust System Repair,Moderate,32135.95,5671.05,37807.0
+Honda,BR-V,2019,Petrol,Poor Acceleration,Engine Filter Replacement,Minor,10210.2,1801.8,12012.0
+Honda,BR-V,2017,Petrol,Fluid Leak,Fluid Replacement,Minor,2572.1,453.9,3026.0
+Toyota,Yaris,2022,Petrol,Fluid Leak,Fluid Replacement,Minor,3821.6,674.4,4496.0
+Suzuki,Cultus,2023,Petrol,Misaligned Wheels,Wheel Alignment,Minor,11920.4,2103.6,14024.0
+MG,HS,2024,Petrol,Tire Wear,Tire Rotation And Balancing,Minor,11141.8,1966.2,13108.0
+MG,HS,2021,Petrol,Ac Not Cooling,Ac Repair,Minor,3482.45,614.55,4097.0
+Kia,Sportage,2024,Petrol,Tire Damage,Tire Replacement,Minor,5420.45,956.55,6377.0
+Toyota,Hilux,2018,Diesel,Check Engine Light,Diagnostic Scan,Minor,10079.3,1778.7,11858.0
+Toyota,Hilux,2014,Diesel,Brake Wear,Brake Pad Replacement,Minor,10801.8,1906.2,12708.0
+Hyundai,Tucson,2024,Petrol,Oil Leak,Oil Filter Replacement,Minor,8522.95,1504.05,10027.0
+MG,HS,2024,Petrol,Tire Wear,Tire Rotation,Minor,4842.45,854.55,5697.0
+MG,HS,2019,Petrol,Oil Leak,Oil Replacement,Minor,11821.8,2086.2,13908.0
+Hyundai,Elantra,2019,Petrol,Tire Damage,Tire Replacement,Moderate,16176.35,2854.65,19031.0
+Kia,Sportage,2017,Petrol,Engine Overheating,Check Coolant Level; Flush Radiator; Replace Thermostat.,Moderate,17919.7,3162.3,21082.0
+Suzuki,Cultus,2010,Petrol,Fluid Leak,Brake Fluid Replacement,Minor,8255.2,1456.8,9712.0
+Suzuki,Mehran,2019,Petrol,Exhaust Issues,Exhaust Repair,Moderate,34352.75,6062.25,40415.0
+MG,HS,2024,Petrol,Engine Overheating,Radiator Replacement,Severe,104519.4,18444.6,122964.0
+Honda,Vezel,2019,Hybrid,Tire Wear,Tire Rotation And Balancing,Minor,11303.3,1994.7,13298.0
+Suzuki,Alto,2010,Petrol,Ac Not Cooling,Ac Repair,Minor,12326.7,2175.3,14502.0
+Suzuki,WagonR,2022,Petrol,Oil Leak,Oil Replacement,Minor,10074.2,1777.8,11852.0
+Kia,Sportage,2017,Petrol,Transmission Issues,Transmission Fluid Change,Moderate,41095.8,7252.2,48348.0
+Suzuki,Alto,2012,Petrol,Engine Overheating,Check Coolant Level; Flush Radiator; Replace Thermostat.,Severe,113151.15,19967.85,133119.0
+Suzuki,Mehran,2019,Petrol,Brake Wear,Brake Replacement,Minor,3947.4,696.6,4644.0
+Honda,BR-V,2023,Petrol,Brake Wear,Brake Pad Replacement,Minor,8307.9,1466.1,9774.0
+Kia,Picanto,2020,Petrol,Brake Wear,Brake Replacement,Severe,60958.6,10757.4,71716.0
+Kia,Sportage,2018,Petrol,Headlight Issues,Headlight Restoration,Minor,8884.2,1567.8,10452.0
+Toyota,Corolla,2019,Petrol,Exhaust Issues,Exhaust System Repair,Severe,110146.4,19437.6,129584.0
+Kia,Picanto,2014,Petrol,Transmission Issues,Transmission Fluid Change,Moderate,25527.2,4504.8,30032.0
+Toyota,Corolla,2023,Petrol,Tire Wear,Tire Rotation And Balancing,Minor,9922.9,1751.1,11674.0
+Toyota,Fortuner,2016,Diesel,Oil Leak,Oil Seal Replacement,Minor,10356.4,1827.6,12184.0
+Hyundai,Tucson,2020,Petrol,Oil Leak,Oil Filter Replacement,Minor,6579.85,1161.15,7741.0
+Kia,Sportage,2020,Petrol,Poor Acceleration,Engine Filter Replacement,Minor,8387.8,1480.2,9868.0
+Changan,Alsvin,2021,Petrol,Steering Issues,Suspension Adjustment,Severe,84650.65,14938.35,99589.0
+Kia,Sportage,2018,Petrol,Dents And Scratches,Body Repair And Repaint,Minor,6488.05,1144.95,7633.0
+Honda,BR-V,2022,Petrol,Headlight Issues,Headlight Restoration,Moderate,33231.6,5864.4,39096.0
+Suzuki,Cultus,2018,Petrol,Steering Issues,Power Steering Service,Severe,115471.65,20377.35,135849.0
+Toyota,Hilux,2013,Diesel,Engine Overheating,Antifreeze Replacement,Moderate,33997.45,5999.55,39997.0
+Toyota,Yaris,2013,Petrol,Ac Not Cooling,Ac Repair,Severe,93206.75,16448.25,109655.0
+Toyota,Yaris,2015,Petrol,Misaligned Wheels,Tire Alignment,Minor,5030.3,887.7,5918.0
+Audi,e-tron,2019,Electric,Headlight Issues,Headlight Restoration,Minor,8040.15,1418.85,9459.0
+Toyota,Prius,2019,Hybrid,Transmission Issues,Transmission Service,Minor,7853.15,1385.85,9239.0
+MG,HS,2019,Petrol,Brake Wear,Brake Pad Replacement,Severe,95337.7,16824.3,112162.0
+Kia,Sportage,2015,Petrol,Unusual Noise,Differential Repair,Minor,5141.65,907.35,6049.0
+Hyundai,Elantra,2021,Petrol,Engine Misfiring,Diagnostic Scan,Severe,52878.5,9331.5,62210.0
+Honda,City,2010,Petrol,Sticking Clutch,Clutch Repair,Severe,48871.6,8624.4,57496.0
+Honda,Vezel,2023,Hybrid,Exhaust Issues,Exhaust Repair,Severe,124463.8,21964.2,146428.0
+Honda,City,2023,Petrol,Check Engine Light,Diagnostic Scan,Moderate,35941.4,6342.6,42284.0
+Toyota,Corolla,2018,Petrol,Oil Leak,Oil Filter Replacement,Moderate,15609.4,2754.6,18364.0
+Hyundai,Tucson,2011,Petrol,Headlight Issues,Headlight Restoration,Minor,5373.7,948.3,6322.0
+Toyota,Yaris,2014,Petrol,Misaligned Wheels,Wheel Alignment,Minor,7732.45,1364.55,9097.0
+Suzuki,Alto,2018,Petrol,Steering Issues,Suspension Adjustment,Severe,119181.9,21032.1,140214.0
+Kia,Sportage,2013,Petrol,Exhaust Issues,Exhaust System Repair,Severe,65609.8,11578.2,77188.0
+Suzuki,Mehran,2019,Petrol,Poor Fuel Economy,Fuel System Cleaning,Minor,8076.7,1425.3,9502.0
+MG,ZS EV,2021,Electric,Misaligned Wheels,Wheel Alignment,Minor,3503.7,618.3,4122.0
+MG,ZS EV,2024,Electric,Tire Damage,Tire Replacement,Moderate,37763.8,6664.2,44428.0
+Toyota,Hilux,2015,Diesel,Check Engine Light,Diagnostic Scan,Moderate,29042.8,5125.2,34168.0
+Suzuki,Alto,2017,Petrol,Exhaust Issues,Exhaust System Repair,Minor,5934.7,1047.3,6982.0
+MG,ZS EV,2020,Electric,Warning Lights,Inspection Service,Minor,6555.2,1156.8,7712.0
+Toyota,Prius,2014,Hybrid,Engine Overheating,Radiator Replacement,Moderate,13790.4,2433.6,16224.0
+Audi,e-tron,2019,Electric,Unusual Noise,Belt Replacement,Minor,4106.35,724.65,4831.0
+Changan,Alsvin,2024,Petrol,Tire Wear,Tire Rotation,Minor,4833.1,852.9,5686.0
+Toyota,Fortuner,2022,Diesel,Rough Idling,Fuel Injector Cleaning,Moderate,38243.2,6748.8,44992.0
+Toyota,Prius,2013,Hybrid,Engine Overheating,Check Coolant Level; Flush Radiator; Replace Thermostat.,Minor,8977.7,1584.3,10562.0
+Changan,Alsvin,2022,Petrol,Headlight Issues,Headlight Restoration,Moderate,19543.2,3448.8,22992.0
+Toyota,Fortuner,2019,Diesel,Check Engine Light,Diagnostic Scan And Repairs,Minor,8767.75,1547.25,10315.0
+Suzuki,Mehran,2017,Petrol,Tire Wear,Tire Rotation And Balancing,Minor,11478.4,2025.6,13504.0
+Honda,BR-V,2019,Petrol,Sticking Clutch,Clutch Repair,Severe,65201.8,11506.2,76708.0
+MG,ZS EV,2024,Electric,Tire Wear,Tire Rotation And Balancing,Minor,10046.15,1772.85,11819.0
+Kia,Picanto,2019,Petrol,Engine Overheating,Check Coolant Level; Flush Radiator; Replace Thermostat.,Moderate,15642.55,2760.45,18403.0
+Honda,BR-V,2022,Petrol,Poor Acceleration,Spark Plug Replacement,Minor,6964.9,1229.1,8194.0
+Suzuki,WagonR,2015,Petrol,Rough Idling,Fuel Injector Cleaning,Moderate,30791.25,5433.75,36225.0
+Honda,Vezel,2014,Hybrid,Oil Leak,Oil Filter Replacement,Moderate,24007.4,4236.6,28244.0
+Audi,e-tron,2021,Electric,Tire Wear,Tire Rotation And Balancing,Minor,5348.2,943.8,6292.0
+Suzuki,WagonR,2017,Petrol,Transmission Issues,Transmission Fluid Replacement,Moderate,41241.15,7277.85,48519.0
+Honda,City,2016,Petrol,Transmission Issues,Transmission Fluid Change,Moderate,18706.8,3301.2,22008.0
+MG,HS,2021,Petrol,Rough Idling,Fuel Injector Cleaning,Minor,4979.3,878.7,5858.0
+Hyundai,Tucson,2019,Petrol,Misaligned Wheels,Wheel Alignment,Minor,12241.7,2160.3,14402.0
+Kia,Picanto,2015,Petrol,Rough Idling,Fuel Injector Cleaning,Moderate,40556.9,7157.1,47714.0
+Kia,Picanto,2023,Petrol,Streaky Wipers,Wiper Replacement,Minor,6694.6,1181.4,7876.0
+Toyota,Hilux,2013,Diesel,Brake Wear,Inspect Pads/Rotors; Replace If Worn.,Minor,8772.0,1548.0,10320.0
+Toyota,Fortuner,2021,Diesel,Body Damage,Body Repair,Minor,6334.2,1117.8,7452.0
+Hyundai,Elantra,2018,Petrol,Transmission Issues,Transmission Fluid Change,Moderate,33748.4,5955.6,39704.0
+Changan,Alsvin,2022,Petrol,Misaligned Wheels,Wheel Alignment,Minor,6804.25,1200.75,8005.0
+MG,HS,2024,Petrol,Engine Misfiring,Spark Plug Replacement,Moderate,31212.0,5508.0,36720.0
+MG,ZS EV,2023,Electric,Check Engine Light,Diagnostic Scan,Minor,6162.5,1087.5,7250.0
+Honda,City,2016,Petrol,Brake Wear,Brake Pad Replacement,Minor,9690.85,1710.15,11401.0
+Honda,City,2016,Petrol,Misaligned Wheels,Tire Alignment,Minor,3179.0,561.0,3740.0
+Hyundai,Elantra,2013,Petrol,Brake Wear,Brake Pad Replacement,Minor,11333.05,1999.95,13333.0
+Kia,Sportage,2022,Petrol,Exhaust Issues,Exhaust System Repair,Moderate,36306.9,6407.1,42714.0
+Kia,Picanto,2023,Petrol,Flickering Lights,Headlight Replacement,Minor,6612.15,1166.85,7779.0
+Hyundai,Elantra,2012,Petrol,Check Engine Light,Diagnostic Scan And Repairs,Moderate,23804.25,4200.75,28005.0
+MG,HS,2023,Petrol,Tire Wear,Tire Rotation,Minor,4026.45,710.55,4737.0
+Toyota,Hilux,2014,Diesel,Engine Misfiring,Spark Plug Replacement,Moderate,21343.5,3766.5,25110.0
+Toyota,Hilux,2019,Diesel,Headlight Issues,Headlight Restoration,Minor,7871.0,1389.0,9260.0
+Suzuki,Cultus,2016,Petrol,Poor Fuel Economy,Fuel Filter Replacement,Minor,4744.7,837.3,5582.0
+Honda,Vezel,2013,Hybrid,Brake Wear,Inspect Pads/Rotors; Replace If Worn.,Severe,123629.95,21817.05,145447.0
+Suzuki,Alto,2013,Petrol,Battery Drainage,Battery Replacement,Moderate,16363.35,2887.65,19251.0
+Honda,Civic,2017,Petrol,Engine Overheating,Check Coolant Level; Flush Radiator; Replace Thermostat.,Moderate,24340.6,4295.4,28636.0
+Honda,BR-V,2023,Petrol,Engine Overheating,Cooling System Flush,Severe,115843.1,20442.9,136286.0
+Honda,Vezel,2017,Hybrid,Brake Wear,Brake Pad Replacement,Severe,79993.5,14116.5,94110.0
+Suzuki,Alto,2023,Petrol,Ac Not Cooling,Ac Repair,Severe,119736.1,21129.9,140866.0
+Suzuki,Alto,2011,Petrol,Exhaust Issues,Exhaust System Repair,Severe,49748.8,8779.2,58528.0
+Changan,Alsvin,2021,Petrol,Engine Misfiring,Spark Plug Replacement,Minor,6088.55,1074.45,7163.0
+Toyota,Hilux,2024,Diesel,Poor Acceleration,Spark Plug Replacement,Moderate,31959.15,5639.85,37599.0
+Suzuki,WagonR,2021,Petrol,Exhaust Issues,Exhaust System Repair,Severe,85443.7,15078.3,100522.0
+Honda,City,2021,Petrol,Headlight Issues,Headlight Restoration,Moderate,39157.8,6910.2,46068.0
+Hyundai,Elantra,2012,Petrol,Rough Idling,Fuel Injector Cleaning,Minor,9288.8,1639.2,10928.0
+Toyota,Corolla,2010,Petrol,Brake Wear,Brake Pad Replacement,Minor,9317.7,1644.3,10962.0
+Kia,Sportage,2024,Petrol,Streaky Wipers,Wiper Replacement,Minor,4394.5,775.5,5170.0
+Suzuki,Cultus,2023,Petrol,Engine Misfiring,Diagnostic Scan,Severe,108495.7,19146.3,127642.0
+Suzuki,Cultus,2012,Petrol,Misaligned Wheels,Wheel Alignment,Minor,8516.15,1502.85,10019.0
+Honda,BR-V,2019,Petrol,Headlight Issues,Headlight Restoration,Moderate,17170.85,3030.15,20201.0
+Honda,BR-V,2017,Petrol,Transmission Issues,Transmission Service,Moderate,20984.8,3703.2,24688.0
+Kia,Sportage,2022,Petrol,Dents And Scratches,Body Repair And Repaint,Minor,10641.15,1877.85,12519.0
+Hyundai,Tucson,2021,Petrol,Sticking Clutch,Clutch Repair,Severe,57720.1,10185.9,67906.0
+Audi,e-tron,2023,Electric,Brake Wear,Brake Pad Replacement,Minor,7027.8,1240.2,8268.0
+Honda,City,2019,Petrol,Sticking Clutch,Clutch Repair,Minor,4309.5,760.5,5070.0
+Toyota,Fortuner,2015,Diesel,Brake Wear,Inspect Pads/Rotors; Replace If Worn.,Severe,97676.05,17236.95,114913.0
+Hyundai,Elantra,2014,Petrol,Headlight Issues,Headlight Restoration,Moderate,41633.0,7347.0,48980.0
+Toyota,Yaris,2024,Petrol,Poor Acceleration,Spark Plug Replacement,Moderate,32948.55,5814.45,38763.0
+Honda,Civic,2013,Petrol,Engine Misfiring,Diagnostic Scan,Severe,118296.2,20875.8,139172.0
+Suzuki,Cultus,2012,Petrol,Unusual Noise,Belt Replacement,Moderate,25087.75,4427.25,29515.0
+Suzuki,Alto,2022,Petrol,Brake Wear,Inspect Pads/Rotors; Replace If Worn.,Severe,95294.35,16816.65,112111.0
+Changan,Alsvin,2023,Petrol,Oil Leak,Oil Seal Replacement,Minor,4550.9,803.1,5354.0
+Kia,Picanto,2016,Petrol,Rough Idling,Fuel Injector Cleaning,Minor,12330.1,2175.9,14506.0
+Toyota,Prius,2010,Hybrid,Body Damage,Body Repair,Minor,12365.8,2182.2,14548.0
+Suzuki,Mehran,2016,Petrol,Steering Issues,Suspension Adjustment,Severe,125166.75,22088.25,147255.0
+Suzuki,Mehran,2010,Petrol,Brake Wear,Brake Pad Replacement,Minor,4378.35,772.65,5151.0
+Toyota,Yaris,2011,Petrol,Engine Misfiring,Spark Plug Replacement,Moderate,32789.6,5786.4,38576.0
+Honda,BR-V,2024,Petrol,Dead Battery,Battery Replacement,Moderate,28373.0,5007.0,33380.0
+Hyundai,Tucson,2013,Petrol,Brake Wear,Brake Pad Replacement,Severe,110953.05,19579.95,130533.0
+Kia,Sportage,2010,Petrol,Transmission Issues,Transmission Fluid Replacement,Minor,12471.2,2200.8,14672.0
+Toyota,Yaris,2020,Petrol,Misaligned Wheels,Wheel Alignment,Minor,7062.65,1246.35,8309.0
+Hyundai,Tucson,2020,Petrol,Streaky Wipers,Wiper Replacement,Minor,8382.7,1479.3,9862.0
+Honda,BR-V,2024,Petrol,Engine Overheating,Check Coolant Level; Flush Radiator; Replace Thermostat.,Minor,12148.2,2143.8,14292.0
+Honda,Vezel,2020,Hybrid,Exhaust Issues,Exhaust System Repair,Severe,42796.65,7552.35,50349.0
+Toyota,Prius,2018,Hybrid,Streaky Wipers,Wiper Replacement,Minor,4239.8,748.2,4988.0
+Toyota,Yaris,2021,Petrol,Flickering Lights,Headlight Replacement,Minor,4862.0,858.0,5720.0
+Toyota,Hilux,2015,Diesel,Headlight Issues,Headlight Restoration,Moderate,35977.1,6348.9,42326.0
+Hyundai,Tucson,2022,Petrol,Exhaust Issues,Exhaust System Repair,Severe,42707.4,7536.6,50244.0
+Suzuki,Alto,2010,Petrol,Brake Wear,Brake Replacement,Minor,6526.3,1151.7,7678.0
+Suzuki,WagonR,2024,Petrol,Headlight Issues,Headlight Restoration,Moderate,37855.6,6680.4,44536.0
+Suzuki,Alto,2015,Petrol,Brake Wear,Inspect Pads/Rotors; Replace If Worn.,Moderate,21588.3,3809.7,25398.0
+Suzuki,Alto,2013,Petrol,Transmission Issues,Transmission Fluid Change,Moderate,15942.6,2813.4,18756.0
+Changan,Alsvin,2023,Petrol,Engine Overheating,Radiator Replacement,Minor,12682.0,2238.0,14920.0
+Kia,Picanto,2024,Petrol,Tire Damage,Tire Replacement,Minor,12048.75,2126.25,14175.0
+Honda,Civic,2020,Petrol,Headlight Issues,Headlight Restoration,Moderate,33569.05,5923.95,39493.0
+Suzuki,WagonR,2024,Petrol,Battery Drainage,Battery Replacement,Minor,8752.45,1544.55,10297.0
+Honda,City,2015,Petrol,Oil Leak,Oil Replacement,Moderate,28100.15,4958.85,33059.0
+Honda,Civic,2024,Petrol,Engine Overheating,Radiator Replacement,Minor,9435.85,1665.15,11101.0
+Suzuki,Mehran,2019,Petrol,Steering Issues,Power Steering Service,Severe,102431.8,18076.2,120508.0
+Honda,Civic,2021,Petrol,Brake Wear,Brake Pad Replacement,Moderate,40160.8,7087.2,47248.0
+Toyota,Prius,2020,Hybrid,Misaligned Wheels,Wheel Alignment,Minor,9039.75,1595.25,10635.0
+Honda,Vezel,2016,Hybrid,Check Engine Light,Diagnostic Scan,Moderate,39466.35,6964.65,46431.0
+Kia,Sportage,2018,Petrol,Steering Issues,Suspension Adjustment,Moderate,20653.3,3644.7,24298.0
+Suzuki,Alto,2019,Petrol,Oil Leak,Oil Seal Replacement,Minor,3373.65,595.35,3969.0
+Toyota,Hilux,2014,Diesel,Tire Wear,Tire Rotation And Balancing,Minor,7934.75,1400.25,9335.0
+Kia,Sportage,2018,Petrol,Battery Drainage,Battery Replacement,Minor,6971.7,1230.3,8202.0
+Honda,City,2013,Petrol,Brake Wear,Brake Replacement,Moderate,22349.9,3944.1,26294.0
+Changan,Alsvin,2022,Petrol,Flickering Lights,Headlight Replacement,Minor,6298.5,1111.5,7410.0
+Kia,Sportage,2019,Petrol,Exhaust Issues,Exhaust System Repair,Moderate,18077.8,3190.2,21268.0
+Suzuki,Mehran,2011,Petrol,Oil Leak,Oil Filter Replacement,Minor,3655.0,645.0,4300.0
+Suzuki,Cultus,2012,Petrol,Unusual Noise,Belt Replacement,Minor,7454.5,1315.5,8770.0
+Kia,Sportage,2022,Petrol,Tire Wear,Tire Rotation And Balancing,Minor,7378.85,1302.15,8681.0
+Suzuki,Alto,2020,Petrol,Poor Acceleration,Engine Filter Replacement,Moderate,30778.5,5431.5,36210.0
+Honda,Vezel,2024,Hybrid,Brake Wear,Brake Replacement,Severe,107139.95,18907.05,126047.0
+MG,ZS EV,2023,Electric,Headlight Issues,Headlight Restoration,Moderate,17601.8,3106.2,20708.0
+Honda,Vezel,2023,Hybrid,Oil Leak,Oil Replacement,Minor,3027.7,534.3,3562.0
+Toyota,Prius,2015,Hybrid,Unusual Noise,Belt Replacement,Minor,2628.2,463.8,3092.0
+Kia,Sportage,2022,Petrol,Headlight Issues,Headlight Restoration,Minor,3745.95,661.05,4407.0
+Honda,Civic,2015,Petrol,Body Damage,Body Repair,Minor,10103.95,1783.05,11887.0
+Honda,BR-V,2023,Petrol,Tire Damage,Tire Replacement,Minor,8211.0,1449.0,9660.0
+MG,ZS EV,2020,Electric,Tire Wear,Tire Rotation And Balancing,Minor,8113.25,1431.75,9545.0
+Toyota,Prius,2022,Hybrid,Engine Overheating,Cooling System Flush,Moderate,24124.7,4257.3,28382.0
+Audi,e-tron,2019,Electric,Battery Drainage,Battery Replacement,Moderate,15027.15,2651.85,17679.0
+MG,ZS EV,2020,Electric,Dead Battery,Battery Health Check & Module Replacement,Severe,112874.9,19919.1,132794.0
+Toyota,Corolla,2012,Petrol,Unusual Noise,Belt Replacement,Moderate,19406.35,3424.65,22831.0
+Suzuki,Cultus,2019,Petrol,Headlight Issues,Headlight Restoration,Moderate,19579.75,3455.25,23035.0
+Suzuki,WagonR,2016,Petrol,Flickering Lights,Headlight Replacement,Minor,4237.25,747.75,4985.0
+Suzuki,Alto,2023,Petrol,Misaligned Wheels,Wheel Alignment,Minor,6114.9,1079.1,7194.0
+Suzuki,Cultus,2019,Petrol,Oil Leak,Oil Seal Replacement,Moderate,15729.25,2775.75,18505.0
+Kia,Picanto,2012,Petrol,Dents And Scratches,Body Repair And Repaint,Minor,7898.2,1393.8,9292.0
+Suzuki,Cultus,2014,Petrol,Streaky Wipers,Wiper Replacement,Minor,8005.3,1412.7,9418.0
+Toyota,Fortuner,2022,Diesel,Transmission Issues,Transmission Fluid Change,Minor,8958.15,1580.85,10539.0
+Changan,Alsvin,2020,Petrol,Check Engine Light,Diagnostic Scan And Repairs,Minor,7468.95,1318.05,8787.0
+Suzuki,Alto,2013,Petrol,Dead Battery,Battery Replacement,Moderate,42257.75,7457.25,49715.0
+Changan,Alsvin,2022,Petrol,Headlight Issues,Headlight Restoration,Minor,11452.05,2020.95,13473.0
+Toyota,Yaris,2014,Petrol,Dents And Scratches,Body Repair And Repaint,Minor,4767.65,841.35,5609.0
+Suzuki,WagonR,2019,Petrol,Engine Overheating,Cooling System Flush,Moderate,18547.0,3273.0,21820.0
+Kia,Picanto,2014,Petrol,Tire Wear,Tire Rotation And Balancing,Minor,8654.7,1527.3,10182.0
+Kia,Sportage,2013,Petrol,Brake Wear,Brake Pad Replacement,Moderate,36279.7,6402.3,42682.0
+MG,HS,2024,Petrol,Headlight Issues,Headlight Restoration,Moderate,33462.8,5905.2,39368.0
+Hyundai,Tucson,2019,Petrol,Dents And Scratches,Body Repair And Repaint,Minor,11225.95,1981.05,13207.0
+Hyundai,Elantra,2013,Petrol,Streaky Wipers,Wiper Replacement,Minor,9504.7,1677.3,11182.0
+Toyota,Yaris,2023,Petrol,Exhaust Issues,Exhaust System Repair,Moderate,23261.1,4104.9,27366.0
+Suzuki,Mehran,2016,Petrol,Warning Lights,Inspection Service,Minor,9770.75,1724.25,11495.0
+Hyundai,Tucson,2016,Petrol,Engine Misfiring,Spark Plug Replacement,Moderate,14553.7,2568.3,17122.0
+Hyundai,Elantra,2011,Petrol,Warning Lights,Inspection Service,Moderate,15815.95,2791.05,18607.0
+Audi,e-tron,2024,Electric,Tire Wear,Tire Rotation And Balancing,Minor,7009.1,1236.9,8246.0
+Toyota,Prius,2010,Hybrid,Steering Issues,Power Steering Service,Moderate,19132.65,3376.35,22509.0
+Toyota,Hilux,2017,Diesel,Tire Wear,Tire Rotation,Minor,3237.65,571.35,3809.0
+Hyundai,Elantra,2018,Petrol,Engine Misfiring,Spark Plug Replacement,Moderate,34158.95,6028.05,40187.0
+Toyota,Hilux,2013,Diesel,Rough Idling,Fuel Injector Cleaning,Minor,5793.6,1022.4,6816.0
+MG,ZS EV,2023,Electric,Check Engine Light,Diagnostic Scan And Repairs,Moderate,31925.15,5633.85,37559.0
+MG,HS,2023,Petrol,Engine Overheating,Check Coolant Level; Flush Radiator; Replace Thermostat.,Moderate,37575.95,6631.05,44207.0
+Honda,Civic,2015,Petrol,Check Engine Light,Diagnostic Scan,Moderate,24858.25,4386.75,29245.0
+Hyundai,Tucson,2023,Petrol,Tire Damage,Tire Replacement,Minor,9158.75,1616.25,10775.0
+Hyundai,Tucson,2021,Petrol,Steering Issues,Power Steering Service,Moderate,41715.45,7361.55,49077.0
+Suzuki,WagonR,2021,Petrol,Headlight Issues,Headlight Restoration,Moderate,34224.4,6039.6,40264.0
+MG,HS,2021,Petrol,Steering Issues,Power Steering Service,Moderate,18616.7,3285.3,21902.0
+Honda,City,2018,Petrol,Brake Wear,Brake Pad Replacement,Moderate,31253.65,5515.35,36769.0
+Changan,Alsvin,2024,Petrol,Flickering Lights,Headlight Replacement,Minor,8960.7,1581.3,10542.0
+Toyota,Fortuner,2013,Diesel,Engine Overheating,Radiator Replacement,Moderate,35123.7,6198.3,41322.0
+MG,HS,2022,Petrol,Exhaust Issues,Exhaust System Repair,Severe,70844.1,12501.9,83346.0
+Toyota,Prius,2018,Hybrid,Transmission Issues,Transmission Fluid Change,Severe,91301.05,16111.95,107413.0
+Suzuki,Alto,2013,Petrol,Exhaust Issues,Exhaust System Repair,Severe,99382.0,17538.0,116920.0
+MG,ZS EV,2021,Electric,Flickering Lights,Headlight Replacement,Moderate,31792.55,5610.45,37403.0
+Suzuki,Cultus,2023,Petrol,Engine Misfiring,Spark Plug Replacement,Minor,6739.65,1189.35,7929.0
+MG,ZS EV,2021,Electric,Unusual Noise,Belt Replacement,Minor,3958.45,698.55,4657.0
+MG,ZS EV,2020,Electric,Warning Lights,Inspection Service,Minor,4889.2,862.8,5752.0
+Honda,Vezel,2023,Hybrid,Headlight Issues,Headlight Restoration,Minor,10296.9,1817.1,12114.0
+Kia,Sportage,2015,Petrol,Brake Wear,Brake Pad Replacement,Minor,3988.2,703.8,4692.0
+Honda,Civic,2021,Petrol,Oil Leak,Oil Replacement,Moderate,23625.75,4169.25,27795.0
+Toyota,Fortuner,2016,Diesel,Misaligned Wheels,Wheel Alignment,Minor,3396.6,599.4,3996.0
+Toyota,Fortuner,2012,Diesel,Transmission Issues,Transmission Service,Moderate,18502.8,3265.2,21768.0
+Kia,Picanto,2016,Petrol,Transmission Issues,Transmission Fluid Change,Moderate,41230.1,7275.9,48506.0
+Hyundai,Tucson,2021,Petrol,Misaligned Wheels,Tire Alignment,Minor,3904.05,688.95,4593.0
+Hyundai,Elantra,2023,Petrol,Dead Battery,Battery Replacement,Minor,5032.0,888.0,5920.0
+Hyundai,Elantra,2017,Petrol,Brake Wear,Brake Replacement,Minor,4426.8,781.2,5208.0
+Suzuki,Cultus,2019,Petrol,Engine Overheating,Antifreeze Replacement,Severe,46376.0,8184.0,54560.0
+Honda,City,2015,Petrol,Poor Fuel Economy,Fuel System Cleaning,Minor,7794.5,1375.5,9170.0
+Suzuki,Cultus,2024,Petrol,Exhaust Issues,Exhaust Repair,Severe,64413.85,11367.15,75781.0
+Honda,BR-V,2019,Petrol,Headlight Issues,Headlight Restoration,Moderate,32468.3,5729.7,38198.0
+Honda,Civic,2018,Petrol,Body Damage,Body Repair,Minor,4157.35,733.65,4891.0
+MG,HS,2022,Petrol,Engine Misfiring,Timing Belt Replacement,Minor,6516.95,1150.05,7667.0
+Toyota,Hilux,2015,Diesel,Fluid Leak,Fluid Replacement,Minor,7571.8,1336.2,8908.0
+Suzuki,WagonR,2021,Petrol,Brake Wear,Inspect Pads/Rotors; Replace If Worn.,Severe,65942.15,11636.85,77579.0
+Suzuki,Mehran,2018,Petrol,Unusual Noise,Differential Repair,Minor,3172.2,559.8,3732.0
+Hyundai,Tucson,2022,Petrol,Poor Fuel Economy,Fuel System Cleaning,Minor,5453.6,962.4,6416.0
+Honda,Vezel,2013,Hybrid,Headlight Issues,Headlight Restoration,Minor,4696.25,828.75,5525.0
+Suzuki,WagonR,2017,Petrol,Poor Acceleration,Engine Filter Replacement,Minor,9749.5,1720.5,11470.0
+Suzuki,Cultus,2020,Petrol,Engine Overheating,Radiator Repair,Severe,78619.9,13874.1,92494.0
+Kia,Picanto,2013,Petrol,Check Engine Light,Diagnostic Scan,Moderate,34374.0,6066.0,40440.0
+Suzuki,Cultus,2011,Petrol,Oil Leak,Oil Seal Replacement,Moderate,25408.2,4483.8,29892.0
+Changan,Alsvin,2022,Petrol,Poor Acceleration,Spark Plug Replacement,Moderate,21899.4,3864.6,25764.0
+Kia,Picanto,2020,Petrol,Engine Overheating,Check Coolant Level; Flush Radiator; Replace Thermostat.,Severe,115410.45,20366.55,135777.0
+Suzuki,Cultus,2018,Petrol,Poor Acceleration,Spark Plug Replacement,Minor,4386.85,774.15,5161.0
+Suzuki,Cultus,2014,Petrol,Oil Leak,Oil Filter Replacement,Moderate,41875.25,7389.75,49265.0
+Toyota,Hilux,2011,Diesel,Oil Leak,Oil Filter Replacement,Moderate,38395.35,6775.65,45171.0
+Toyota,Hilux,2010,Diesel,Engine Misfiring,Spark Plug Replacement,Minor,5856.5,1033.5,6890.0
+Changan,Alsvin,2020,Petrol,Brake Wear,Brake Pad Replacement,Minor,7440.9,1313.1,8754.0
+MG,ZS EV,2022,Electric,Dead Battery,Battery Replacement,Minor,7590.5,1339.5,8930.0
+Hyundai,Tucson,2024,Petrol,Sticking Clutch,Clutch Repair,Minor,9196.15,1622.85,10819.0
+Toyota,Hilux,2024,Diesel,Headlight Issues,Headlight Restoration,Moderate,38898.55,6864.45,45763.0
+Suzuki,Cultus,2011,Petrol,Engine Misfiring,Timing Belt Replacement,Minor,10460.1,1845.9,12306.0
+Hyundai,Elantra,2017,Petrol,Transmission Issues,Transmission Fluid Replacement,Minor,6265.35,1105.65,7371.0
+Honda,BR-V,2020,Petrol,Headlight Issues,Headlight Restoration,Moderate,39242.8,6925.2,46168.0
+Toyota,Prius,2013,Hybrid,Engine Misfiring,Spark Plug Replacement,Severe,46003.7,8118.3,54122.0
+MG,ZS EV,2021,Electric,Brake Wear,Brake Pad Replacement,Severe,97667.55,17235.45,114903.0
+Suzuki,WagonR,2024,Petrol,Brake Wear,Brake Pad Replacement,Severe,120904.0,21336.0,142240.0
+Honda,City,2016,Petrol,Headlight Issues,Headlight Restoration,Minor,12510.3,2207.7,14718.0
+Suzuki,Alto,2014,Petrol,Transmission Issues,Transmission Fluid Change,Moderate,20085.5,3544.5,23630.0
+Honda,Civic,2019,Petrol,Unusual Noise,Differential Repair,Moderate,33647.25,5937.75,39585.0
+Suzuki,Cultus,2019,Petrol,Misaligned Wheels,Wheel Alignment,Minor,10511.95,1855.05,12367.0
+Suzuki,WagonR,2021,Petrol,Exhaust Issues,Exhaust System Repair,Severe,124638.05,21994.95,146633.0
+Suzuki,WagonR,2017,Petrol,Brake Wear,Inspect Pads/Rotors; Replace If Worn.,Severe,67603.05,11929.95,79533.0
+Kia,Sportage,2023,Petrol,Headlight Issues,Headlight Restoration,Moderate,13855.0,2445.0,16300.0
+Hyundai,Tucson,2018,Petrol,Warning Lights,Inspection Service,Minor,10339.4,1824.6,12164.0
+Honda,Vezel,2014,Hybrid,Flickering Lights,Headlight Replacement,Minor,8960.7,1581.3,10542.0
+Toyota,Hilux,2014,Diesel,Fluid Leak,Brake Fluid Replacement,Minor,3218.95,568.05,3787.0
+Toyota,Yaris,2011,Petrol,Poor Acceleration,Spark Plug Replacement,Minor,6698.0,1182.0,7880.0
+MG,HS,2021,Petrol,Dents And Scratches,Body Repair And Repaint,Minor,4385.15,773.85,5159.0
+Toyota,Corolla,2012,Petrol,Brake Wear,Brake Pad Replacement,Minor,8385.25,1479.75,9865.0
+Suzuki,Alto,2019,Petrol,Exhaust Issues,Exhaust System Repair,Moderate,25915.65,4573.35,30489.0
+Audi,e-tron,2020,Electric,Battery Drainage,Battery Replacement,Moderate,41060.95,7246.05,48307.0
+Suzuki,Alto,2017,Petrol,Brake Wear,Brake Pad Replacement,Severe,109510.6,19325.4,128836.0
+MG,HS,2021,Petrol,Brake Wear,Brake Replacement,Severe,52155.15,9203.85,61359.0
+Honda,BR-V,2018,Petrol,Misaligned Wheels,Wheel Alignment,Minor,3378.75,596.25,3975.0
+Suzuki,Cultus,2018,Petrol,Fluid Leak,Fluid Replacement,Minor,12607.2,2224.8,14832.0
+Honda,BR-V,2022,Petrol,Brake Wear,Brake Pad Replacement,Moderate,28497.1,5028.9,33526.0
+Audi,e-tron,2021,Electric,Warning Lights,Inspection Service,Minor,8761.8,1546.2,10308.0
+Honda,City,2018,Petrol,Engine Misfiring,Diagnostic Scan,Severe,64050.9,11303.1,75354.0
+Kia,Sportage,2022,Petrol,Misaligned Wheels,Wheel Alignment,Minor,5387.3,950.7,6338.0
+Kia,Picanto,2018,Petrol,Tire Wear,Tire Rotation And Balancing,Minor,10405.7,1836.3,12242.0
+Honda,Civic,2010,Petrol,Engine Overheating,Radiator Replacement,Moderate,40969.15,7229.85,48199.0
+Kia,Sportage,2011,Petrol,Engine Misfiring,Spark Plug Replacement,Moderate,19778.65,3490.35,23269.0
+Honda,Vezel,2014,Hybrid,Misaligned Wheels,Wheel Alignment,Minor,12387.9,2186.1,14574.0
+MG,HS,2019,Petrol,Misaligned Wheels,Tire Alignment,Minor,11870.25,2094.75,13965.0
+Suzuki,Alto,2024,Petrol,Misaligned Wheels,Wheel Alignment,Minor,12202.6,2153.4,14356.0
+Toyota,Yaris,2019,Petrol,Transmission Issues,Transmission Fluid Change,Minor,8281.55,1461.45,9743.0
+MG,ZS EV,2020,Electric,Check Engine Light,Diagnostic Scan,Minor,8058.85,1422.15,9481.0
+MG,HS,2021,Petrol,Poor Fuel Economy,Fuel Filter Replacement,Minor,9309.2,1642.8,10952.0
+Honda,Civic,2015,Petrol,Engine Misfiring,Spark Plug Replacement,Severe,56955.95,10051.05,67007.0
+Kia,Sportage,2016,Petrol,Ac Not Cooling,Ac Repair,Severe,60531.05,10681.95,71213.0
+Toyota,Yaris,2010,Petrol,Transmission Issues,Transmission Fluid Change,Minor,8636.0,1524.0,10160.0
+Suzuki,Mehran,2010,Petrol,Tire Damage,Tire Replacement,Moderate,42395.45,7481.55,49877.0
+Honda,Civic,2017,Petrol,Headlight Issues,Headlight Restoration,Minor,6305.3,1112.7,7418.0
+Toyota,Hilux,2022,Diesel,Check Engine Light,Diagnostic Scan And Repairs,Moderate,17888.25,3156.75,21045.0
+Honda,Vezel,2022,Hybrid,Fluid Leak,Brake Fluid Replacement,Minor,4650.35,820.65,5471.0
+Suzuki,Cultus,2011,Petrol,Engine Overheating,Check Coolant Level; Flush Radiator; Replace Thermostat.,Minor,12534.95,2212.05,14747.0
+Audi,e-tron,2021,Electric,Ac Not Cooling,Ac Repair,Moderate,27866.4,4917.6,32784.0
+Audi,e-tron,2019,Electric,Tire Damage,Tire Replacement,Moderate,31052.2,5479.8,36532.0
+Kia,Picanto,2020,Petrol,Engine Overheating,Radiator Replacement,Moderate,30027.1,5298.9,35326.0
+Honda,BR-V,2018,Petrol,Battery Drainage,Battery Replacement,Minor,3995.85,705.15,4701.0
+Toyota,Fortuner,2016,Diesel,Headlight Issues,Headlight Restoration,Moderate,37748.5,6661.5,44410.0
+Changan,Alsvin,2022,Petrol,Ac Not Cooling,Ac Repair,Moderate,41367.8,7300.2,48668.0
+Kia,Picanto,2010,Petrol,Check Engine Light,Diagnostic Scan,Moderate,27774.6,4901.4,32676.0
+Suzuki,Mehran,2010,Petrol,Poor Acceleration,Spark Plug Replacement,Moderate,26355.1,4650.9,31006.0
+MG,ZS EV,2020,Electric,Misaligned Wheels,Wheel Alignment,Minor,5040.5,889.5,5930.0
+Changan,Alsvin,2023,Petrol,Battery Drainage,Battery Replacement,Moderate,20285.25,3579.75,23865.0
+MG,ZS EV,2023,Electric,Battery Drainage,Battery Replacement,Minor,11990.95,2116.05,14107.0
+Hyundai,Tucson,2015,Petrol,Dead Battery,Battery Replacement,Minor,2945.25,519.75,3465.0
+Honda,Vezel,2017,Hybrid,Dents And Scratches,Body Repair And Repaint,Minor,11610.15,2048.85,13659.0
+Toyota,Prius,2010,Hybrid,Battery Drainage,Battery Replacement,Moderate,15013.55,2649.45,17663.0
+MG,ZS EV,2021,Electric,Tire Wear,Tire Rotation And Balancing,Minor,5019.25,885.75,5905.0
+MG,HS,2019,Petrol,Exhaust Issues,Exhaust System Repair,Severe,53023.85,9357.15,62381.0
+Suzuki,Alto,2014,Petrol,Tire Damage,Tire Replacement,Moderate,35076.95,6190.05,41267.0
+Suzuki,Alto,2011,Petrol,Poor Fuel Economy,Fuel Filter Replacement,Minor,5957.65,1051.35,7009.0
+Toyota,Hilux,2015,Diesel,Steering Issues,Suspension Adjustment,Moderate,25643.65,4525.35,30169.0
+Changan,Alsvin,2023,Petrol,Ac Not Cooling,Ac Repair,Minor,8064.8,1423.2,9488.0
+Suzuki,Mehran,2019,Petrol,Exhaust Issues,Exhaust System Repair,Minor,2908.7,513.3,3422.0
+Honda,Vezel,2018,Hybrid,Dead Battery,Battery Replacement,Minor,12180.5,2149.5,14330.0
+Toyota,Hilux,2012,Diesel,Body Damage,Body Repair,Minor,7372.05,1300.95,8673.0
+Audi,e-tron,2022,Electric,Unusual Noise,Belt Replacement,Minor,7678.05,1354.95,9033.0
+Changan,Alsvin,2024,Petrol,Tire Wear,Tire Rotation And Balancing,Minor,10396.35,1834.65,12231.0
+Changan,Alsvin,2021,Petrol,Check Engine Light,Diagnostic Scan And Repairs,Moderate,31441.5,5548.5,36990.0
+Honda,Civic,2021,Petrol,Engine Misfiring,Spark Plug Replacement,Minor,7597.3,1340.7,8938.0
+Toyota,Prius,2017,Hybrid,Oil Leak,Oil Filter Replacement,Minor,11064.45,1952.55,13017.0
+Toyota,Yaris,2024,Petrol,Headlight Issues,Headlight Restoration,Minor,11711.3,2066.7,13778.0
+Suzuki,Cultus,2017,Petrol,Brake Wear,Brake Pad Replacement,Severe,48907.3,8630.7,57538.0
+MG,HS,2019,Petrol,Misaligned Wheels,Wheel Alignment,Minor,6990.4,1233.6,8224.0
+Changan,Alsvin,2021,Petrol,Exhaust Issues,Exhaust Repair,Severe,56602.35,9988.65,66591.0
+Audi,e-tron,2019,Electric,Tire Wear,Tire Rotation And Balancing,Minor,12518.8,2209.2,14728.0
+Honda,BR-V,2023,Petrol,Rough Idling,Fuel Injector Cleaning,Minor,12046.2,2125.8,14172.0
+Hyundai,Elantra,2012,Petrol,Battery Drainage,Battery Replacement,Moderate,28925.5,5104.5,34030.0
+MG,ZS EV,2024,Electric,Misaligned Wheels,Wheel Alignment,Minor,6485.5,1144.5,7630.0
+Changan,Alsvin,2024,Petrol,Poor Fuel Economy,Fuel System Cleaning,Minor,9694.25,1710.75,11405.0
+Toyota,Yaris,2016,Petrol,Fluid Leak,Fluid Replacement,Minor,4862.0,858.0,5720.0
+Honda,Civic,2014,Petrol,Fluid Leak,Fluid Replacement,Minor,8549.3,1508.7,10058.0
+Suzuki,WagonR,2016,Petrol,Unusual Noise,Belt Replacement,Minor,6242.4,1101.6,7344.0
+Honda,Vezel,2024,Hybrid,Dead Battery,Battery Replacement,Moderate,36435.25,6429.75,42865.0
+Toyota,Corolla,2013,Petrol,Engine Misfiring,Spark Plug Replacement,Severe,77809.85,13731.15,91541.0
+Kia,Picanto,2023,Petrol,Brake Wear,Brake Pad Replacement,Minor,6731.15,1187.85,7919.0
+Honda,Vezel,2013,Hybrid,Sticking Clutch,Clutch Repair,Minor,11274.4,1989.6,13264.0
+Toyota,Hilux,2015,Diesel,Rough Idling,Fuel Injector Cleaning,Moderate,31211.15,5507.85,36719.0
+Suzuki,WagonR,2024,Petrol,Transmission Issues,Transmission Fluid Change,Moderate,29421.05,5191.95,34613.0
+Kia,Picanto,2017,Petrol,Headlight Issues,Headlight Restoration,Minor,3069.35,541.65,3611.0
+Honda,City,2017,Petrol,Transmission Issues,Transmission Service,Severe,91274.7,16107.3,107382.0
+Hyundai,Elantra,2014,Petrol,Engine Misfiring,Spark Plug Replacement,Moderate,20751.05,3661.95,24413.0
+Honda,City,2024,Petrol,Headlight Issues,Headlight Restoration,Minor,3407.65,601.35,4009.0
+Changan,Alsvin,2020,Petrol,Steering Issues,Suspension Adjustment,Minor,12159.25,2145.75,14305.0
+Honda,BR-V,2017,Petrol,Brake Wear,Brake Pad Replacement,Minor,6938.55,1224.45,8163.0
+Honda,BR-V,2021,Petrol,Tire Damage,Tire Replacement,Minor,10601.2,1870.8,12472.0
+MG,HS,2023,Petrol,Headlight Issues,Headlight Restoration,Moderate,16588.6,2927.4,19516.0
+Toyota,Prius,2020,Hybrid,Battery Drainage,Battery Replacement,Minor,7699.3,1358.7,9058.0
+Suzuki,WagonR,2022,Petrol,Engine Overheating,Cooling System Flush,Severe,100826.15,17792.85,118619.0
+Suzuki,Alto,2018,Petrol,Misaligned Wheels,Wheel Alignment,Minor,8410.75,1484.25,9895.0
+Hyundai,Tucson,2017,Petrol,Dents And Scratches,Body Repair And Repaint,Minor,6940.25,1224.75,8165.0
+Kia,Sportage,2019,Petrol,Warning Lights,Inspection Service,Moderate,41801.3,7376.7,49178.0
+Kia,Picanto,2021,Petrol,Engine Overheating,Antifreeze Replacement,Minor,4322.25,762.75,5085.0
+Toyota,Corolla,2019,Petrol,Dents And Scratches,Body Repair And Repaint,Minor,6289.15,1109.85,7399.0
+Suzuki,WagonR,2019,Petrol,Streaky Wipers,Wiper Replacement,Minor,11343.25,2001.75,13345.0
+Suzuki,Alto,2024,Petrol,Headlight Issues,Headlight Restoration,Minor,2908.7,513.3,3422.0
+Toyota,Hilux,2011,Diesel,Battery Drainage,Battery Replacement,Minor,8786.45,1550.55,10337.0
+Honda,Vezel,2018,Hybrid,Transmission Issues,Transmission Fluid Change,Minor,11310.95,1996.05,13307.0
+Toyota,Prius,2017,Hybrid,Flickering Lights,Headlight Replacement,Minor,9412.9,1661.1,11074.0
+Honda,Civic,2023,Petrol,Engine Overheating,Cooling System Flush,Minor,3992.45,704.55,4697.0
+MG,HS,2019,Petrol,Headlight Issues,Headlight Restoration,Minor,5095.75,899.25,5995.0
+Toyota,Hilux,2017,Diesel,Misaligned Wheels,Wheel Alignment,Minor,8358.9,1475.1,9834.0
+Honda,City,2021,Petrol,Oil Leak,Oil Replacement,Minor,11789.5,2080.5,13870.0
+Hyundai,Elantra,2010,Petrol,Headlight Issues,Headlight Restoration,Minor,5372.0,948.0,6320.0
+Toyota,Prius,2019,Hybrid,Misaligned Wheels,Wheel Alignment,Minor,5844.6,1031.4,6876.0
+Kia,Sportage,2013,Petrol,Poor Acceleration,Spark Plug Replacement,Moderate,41582.85,7338.15,48921.0
+MG,HS,2024,Petrol,Oil Leak,Oil Replacement,Moderate,21103.8,3724.2,24828.0
+MG,ZS EV,2021,Electric,Check Engine Light,Diagnostic Scan And Repairs,Minor,11941.65,2107.35,14049.0
+Suzuki,Mehran,2016,Petrol,Poor Acceleration,Engine Filter Replacement,Moderate,26871.05,4741.95,31613.0
+MG,ZS EV,2024,Electric,Check Engine Light,Diagnostic Scan,Moderate,36428.45,6428.55,42857.0
+Honda,City,2016,Petrol,Streaky Wipers,Wiper Replacement,Minor,6970.0,1230.0,8200.0
+Toyota,Yaris,2018,Petrol,Check Engine Light,Diagnostic Scan,Minor,4877.3,860.7,5738.0
+Honda,Civic,2020,Petrol,Oil Leak,Oil Seal Replacement,Minor,6565.4,1158.6,7724.0
+Audi,e-tron,2019,Electric,Headlight Issues,Headlight Restoration,Moderate,13317.8,2350.2,15668.0
+Honda,City,2020,Petrol,Battery Drainage,Battery Replacement,Moderate,12906.4,2277.6,15184.0
+Toyota,Fortuner,2012,Diesel,Poor Fuel Economy,Fuel Filter Replacement,Minor,6440.45,1136.55,7577.0
+Kia,Sportage,2014,Petrol,Fluid Leak,Brake Fluid Replacement,Minor,6105.55,1077.45,7183.0
+Toyota,Yaris,2012,Petrol,Engine Misfiring,Diagnostic Scan,Moderate,33449.2,5902.8,39352.0
+Suzuki,Cultus,2020,Petrol,Transmission Issues,Transmission Service,Moderate,37041.3,6536.7,43578.0
+Suzuki,WagonR,2017,Petrol,Misaligned Wheels,Wheel Alignment,Minor,6671.65,1177.35,7849.0
+Suzuki,WagonR,2021,Petrol,Fluid Leak,Fluid Replacement,Minor,9112.0,1608.0,10720.0
+Suzuki,Mehran,2019,Petrol,Engine Misfiring,Timing Belt Replacement,Minor,10886.8,1921.2,12808.0
+Suzuki,WagonR,2017,Petrol,Transmission Issues,Transmission Fluid Replacement,Severe,61480.5,10849.5,72330.0
+Kia,Sportage,2017,Petrol,Brake Wear,Brake Pad Replacement,Severe,52530.0,9270.0,61800.0
+Suzuki,Mehran,2019,Petrol,Dents And Scratches,Body Repair And Repaint,Minor,3444.2,607.8,4052.0
+Toyota,Hilux,2021,Diesel,Unusual Noise,Belt Replacement,Moderate,28311.8,4996.2,33308.0
+MG,HS,2022,Petrol,Check Engine Light,Diagnostic Scan,Moderate,23525.45,4151.55,27677.0
+Honda,Civic,2013,Petrol,Tire Wear,Tire Rotation And Balancing,Minor,4231.3,746.7,4978.0
+Kia,Picanto,2014,Petrol,Dents And Scratches,Body Repair And Repaint,Minor,7485.95,1321.05,8807.0
+Suzuki,Mehran,2014,Petrol,Headlight Issues,Headlight Restoration,Minor,3663.5,646.5,4310.0
+Toyota,Corolla,2017,Petrol,Engine Overheating,Check Coolant Level; Flush Radiator; Replace Thermostat.,Severe,47382.4,8361.6,55744.0
+Suzuki,Alto,2016,Petrol,Misaligned Wheels,Wheel Alignment,Minor,11304.15,1994.85,13299.0
+Suzuki,Mehran,2018,Petrol,Headlight Issues,Headlight Restoration,Moderate,36771.85,6489.15,43261.0
+Toyota,Yaris,2024,Petrol,Misaligned Wheels,Wheel Alignment,Minor,11892.35,2098.65,13991.0
+Suzuki,Mehran,2019,Petrol,Battery Drainage,Battery Replacement,Minor,8413.3,1484.7,9898.0
+Suzuki,Cultus,2023,Petrol,Rough Idling,Fuel Injector Cleaning,Minor,11211.5,1978.5,13190.0
+Suzuki,WagonR,2017,Petrol,Battery Drainage,Battery Replacement,Minor,4023.05,709.95,4733.0
+Honda,Civic,2011,Petrol,Engine Overheating,Radiator Repair,Minor,5598.1,987.9,6586.0
+Toyota,Corolla,2019,Petrol,Brake Wear,Brake Replacement,Minor,8050.35,1420.65,9471.0
+Toyota,Hilux,2021,Diesel,Transmission Issues,Transmission Fluid Replacement,Moderate,14074.3,2483.7,16558.0
+Honda,City,2013,Petrol,Exhaust Issues,Exhaust Repair,Moderate,37728.1,6657.9,44386.0
+Kia,Picanto,2015,Petrol,Poor Fuel Economy,Fuel System Cleaning,Minor,5714.55,1008.45,6723.0
+Suzuki,Alto,2021,Petrol,Engine Overheating,Antifreeze Replacement,Moderate,35972.85,6348.15,42321.0
+Hyundai,Elantra,2011,Petrol,Brake Wear,Inspect Pads/Rotors; Replace If Worn.,Minor,6624.05,1168.95,7793.0
+Kia,Sportage,2016,Petrol,Engine Overheating,Antifreeze Replacement,Minor,8800.9,1553.1,10354.0
+Suzuki,Cultus,2012,Petrol,Steering Issues,Power Steering Service,Severe,60161.3,10616.7,70778.0
+MG,HS,2022,Petrol,Brake Wear,Brake Replacement,Moderate,22383.05,3949.95,26333.0
+MG,ZS EV,2022,Electric,Check Engine Light,Diagnostic Scan,Minor,7884.6,1391.4,9276.0
+Suzuki,Cultus,2020,Petrol,Headlight Issues,Headlight Restoration,Moderate,41393.3,7304.7,48698.0
+Toyota,Yaris,2011,Petrol,Sticking Clutch,Clutch Repair,Moderate,25737.15,4541.85,30279.0
+Hyundai,Elantra,2020,Petrol,Check Engine Light,Diagnostic Scan,Moderate,33132.15,5846.85,38979.0
+Hyundai,Tucson,2017,Petrol,Headlight Issues,Headlight Restoration,Minor,10939.5,1930.5,12870.0
+Suzuki,Mehran,2015,Petrol,Unusual Noise,Differential Repair,Minor,8435.4,1488.6,9924.0
+Toyota,Corolla,2010,Petrol,Poor Fuel Economy,Fuel Filter Replacement,Minor,8585.0,1515.0,10100.0
+Toyota,Hilux,2021,Diesel,Engine Misfiring,Diagnostic Scan,Severe,50598.8,8929.2,59528.0
+Honda,City,2010,Petrol,Headlight Issues,Headlight Restoration,Minor,12248.5,2161.5,14410.0
+Honda,Vezel,2016,Hybrid,Unusual Noise,Belt Replacement,Moderate,38584.9,6809.1,45394.0
+Toyota,Hilux,2017,Diesel,Oil Leak,Oil Seal Replacement,Moderate,18745.05,3307.95,22053.0
+Honda,Civic,2014,Petrol,Poor Fuel Economy,Fuel System Cleaning,Minor,9285.4,1638.6,10924.0
+Hyundai,Tucson,2021,Petrol,Battery Drainage,Battery Replacement,Minor,11958.65,2110.35,14069.0
+Suzuki,Alto,2020,Petrol,Engine Overheating,Radiator Replacement,Minor,3496.9,617.1,4114.0
+Toyota,Yaris,2014,Petrol,Fluid Leak,Brake Fluid Replacement,Minor,4822.05,850.95,5673.0
+Kia,Picanto,2013,Petrol,Headlight Issues,Headlight Restoration,Moderate,28593.15,5045.85,33639.0
+MG,HS,2023,Petrol,Transmission Issues,Transmission Service,Minor,8956.45,1580.55,10537.0
+Honda,City,2015,Petrol,Dead Battery,Battery Replacement,Moderate,34851.7,6150.3,41002.0
+Honda,BR-V,2023,Petrol,Headlight Issues,Headlight Restoration,Minor,5330.35,940.65,6271.0
+Suzuki,WagonR,2015,Petrol,Warning Lights,Inspection Service,Minor,4025.6,710.4,4736.0
+Honda,Civic,2012,Petrol,Poor Acceleration,Spark Plug Replacement,Moderate,23148.9,4085.1,27234.0
+Honda,BR-V,2018,Petrol,Streaky Wipers,Wiper Replacement,Minor,7838.7,1383.3,9222.0
+Toyota,Yaris,2021,Petrol,Misaligned Wheels,Wheel Alignment,Minor,5297.2,934.8,6232.0
+Toyota,Yaris,2020,Petrol,Unusual Noise,Differential Repair,Moderate,29385.35,5185.65,34571.0
+Toyota,Hilux,2023,Diesel,Transmission Issues,Transmission Fluid Replacement,Minor,11831.15,2087.85,13919.0
+Suzuki,Alto,2016,Petrol,Tire Damage,Tire Replacement,Minor,8704.0,1536.0,10240.0
+Toyota,Fortuner,2024,Diesel,Body Damage,Body Repair,Minor,5850.55,1032.45,6883.0
+Toyota,Corolla,2024,Petrol,Exhaust Issues,Exhaust System Repair,Severe,48068.35,8482.65,56551.0
+Toyota,Fortuner,2022,Diesel,Oil Leak,Oil Replacement,Moderate,33921.8,5986.2,39908.0
+Suzuki,WagonR,2016,Petrol,Misaligned Wheels,Wheel Alignment,Minor,6723.5,1186.5,7910.0
+MG,HS,2020,Petrol,Exhaust Issues,Exhaust Repair,Severe,84619.2,14932.8,99552.0
+Honda,Vezel,2014,Hybrid,Dead Battery,Battery Replacement,Minor,7204.6,1271.4,8476.0
+Kia,Picanto,2023,Petrol,Rough Idling,Fuel Injector Cleaning,Moderate,24403.5,4306.5,28710.0
+Hyundai,Elantra,2022,Petrol,Engine Misfiring,Spark Plug Replacement,Severe,99202.65,17506.35,116709.0
+Honda,City,2011,Petrol,Transmission Issues,Transmission Fluid Change,Severe,49651.9,8762.1,58414.0
+Suzuki,Cultus,2013,Petrol,Misaligned Wheels,Tire Alignment,Minor,5554.75,980.25,6535.0
+Honda,BR-V,2021,Petrol,Oil Leak,Oil Seal Replacement,Minor,5719.65,1009.35,6729.0
+Honda,Vezel,2015,Hybrid,Engine Misfiring,Spark Plug Replacement,Minor,11768.25,2076.75,13845.0
+Hyundai,Tucson,2019,Petrol,Transmission Issues,Transmission Fluid Change,Minor,4913.85,867.15,5781.0
+Honda,Civic,2024,Petrol,Flickering Lights,Headlight Replacement,Minor,12268.9,2165.1,14434.0
+Suzuki,WagonR,2020,Petrol,Headlight Issues,Headlight Restoration,Minor,4959.75,875.25,5835.0
+Toyota,Yaris,2016,Petrol,Ac Not Cooling,Ac Repair,Minor,9500.45,1676.55,11177.0
+Toyota,Hilux,2020,Diesel,Battery Drainage,Battery Replacement,Moderate,29852.0,5268.0,35120.0
+Kia,Sportage,2014,Petrol,Check Engine Light,Diagnostic Scan And Repairs,Moderate,25234.8,4453.2,29688.0
+Honda,BR-V,2018,Petrol,Transmission Issues,Transmission Fluid Replacement,Minor,4925.75,869.25,5795.0
+Toyota,Hilux,2012,Diesel,Engine Overheating,Cooling System Flush,Severe,101620.05,17932.95,119553.0
+Honda,Vezel,2013,Hybrid,Engine Misfiring,Spark Plug Replacement,Minor,8468.55,1494.45,9963.0
+Toyota,Corolla,2018,Petrol,Oil Leak,Oil Seal Replacement,Moderate,39196.05,6916.95,46113.0
+Suzuki,WagonR,2021,Petrol,Misaligned Wheels,Tire Alignment,Minor,3546.2,625.8,4172.0
+Suzuki,Mehran,2011,Petrol,Rough Idling,Fuel Injector Cleaning,Moderate,15043.3,2654.7,17698.0
+Toyota,Yaris,2019,Petrol,Misaligned Wheels,Wheel Alignment,Minor,4556.85,804.15,5361.0
+Suzuki,Mehran,2019,Petrol,Flickering Lights,Headlight Replacement,Minor,8232.25,1452.75,9685.0
+Suzuki,Mehran,2019,Petrol,Transmission Issues,Transmission Fluid Replacement,Moderate,29557.9,5216.1,34774.0
+Toyota,Yaris,2014,Petrol,Engine Overheating,Radiator Repair,Minor,9820.05,1732.95,11553.0
+Suzuki,Mehran,2012,Petrol,Engine Overheating,Cooling System Flush,Minor,10970.1,1935.9,12906.0
+MG,HS,2022,Petrol,Brake Wear,Brake Pad Replacement,Severe,80481.4,14202.6,94684.0
+Suzuki,Cultus,2021,Petrol,Misaligned Wheels,Wheel Alignment,Minor,8000.2,1411.8,9412.0
+Honda,BR-V,2022,Petrol,Transmission Issues,Transmission Fluid Replacement,Minor,4370.7,771.3,5142.0
+Toyota,Prius,2018,Hybrid,Headlight Issues,Headlight Restoration,Moderate,35950.75,6344.25,42295.0
+Audi,e-tron,2023,Electric,Brake Wear,Brake Pad Replacement,Minor,8805.15,1553.85,10359.0
+Suzuki,WagonR,2015,Petrol,Streaky Wipers,Wiper Replacement,Minor,10509.4,1854.6,12364.0
+Toyota,Prius,2011,Hybrid,Unusual Noise,Differential Repair,Minor,12663.3,2234.7,14898.0
+Audi,e-tron,2020,Electric,Battery Drainage,Battery Replacement,Minor,3968.65,700.35,4669.0
+MG,HS,2022,Petrol,Oil Leak,Oil Replacement,Moderate,39152.7,6909.3,46062.0
+Changan,Alsvin,2021,Petrol,Engine Overheating,Radiator Repair,Moderate,32849.95,5797.05,38647.0
+Toyota,Yaris,2021,Petrol,Flickering Lights,Headlight Replacement,Minor,11980.75,2114.25,14095.0
+Suzuki,Mehran,2018,Petrol,Oil Leak,Oil Replacement,Minor,10034.25,1770.75,11805.0
+Kia,Picanto,2020,Petrol,Engine Overheating,Antifreeze Replacement,Severe,110477.05,19495.95,129973.0
+MG,ZS EV,2021,Electric,Brake Wear,Brake Pad Replacement,Severe,115624.65,20404.35,136029.0
+Honda,BR-V,2024,Petrol,Headlight Issues,Headlight Restoration,Minor,8815.35,1555.65,10371.0
+Honda,Vezel,2021,Hybrid,Rough Idling,Fuel Injector Cleaning,Minor,8383.55,1479.45,9863.0
+Toyota,Yaris,2021,Petrol,Transmission Issues,Transmission Fluid Replacement,Severe,79800.55,14082.45,93883.0
+Hyundai,Elantra,2018,Petrol,Check Engine Light,Diagnostic Scan,Moderate,39746.0,7014.0,46760.0
+Suzuki,Mehran,2014,Petrol,Poor Acceleration,Spark Plug Replacement,Moderate,34625.6,6110.4,40736.0
+Toyota,Fortuner,2017,Diesel,Tire Wear,Tire Rotation,Minor,6629.15,1169.85,7799.0
+Toyota,Prius,2011,Hybrid,Brake Wear,Inspect Pads/Rotors; Replace If Worn.,Moderate,17862.75,3152.25,21015.0
+Honda,City,2015,Petrol,Engine Misfiring,Spark Plug Replacement,Minor,4364.75,770.25,5135.0
+Toyota,Yaris,2012,Petrol,Transmission Issues,Transmission Service,Minor,4162.45,734.55,4897.0
+Suzuki,WagonR,2021,Petrol,Transmission Issues,Transmission Fluid Change,Moderate,32241.35,5689.65,37931.0
+Honda,Vezel,2021,Hybrid,Transmission Issues,Transmission Fluid Replacement,Moderate,22220.7,3921.3,26142.0
+Toyota,Fortuner,2023,Diesel,Engine Overheating,Check Coolant Level; Flush Radiator; Replace Thermostat.,Severe,73091.5,12898.5,85990.0
+Honda,Vezel,2019,Hybrid,Fluid Leak,Brake Fluid Replacement,Minor,9692.55,1710.45,11403.0
+Suzuki,Mehran,2014,Petrol,Body Damage,Body Repair,Minor,10021.5,1768.5,11790.0
+Honda,City,2021,Petrol,Exhaust Issues,Exhaust System Repair,Moderate,25949.65,4579.35,30529.0
+Honda,BR-V,2017,Petrol,Oil Leak,Oil Seal Replacement,Minor,9667.9,1706.1,11374.0
+Suzuki,Cultus,2019,Petrol,Engine Misfiring,Spark Plug Replacement,Moderate,32219.25,5685.75,37905.0
+Toyota,Hilux,2023,Diesel,Tire Damage,Tire Replacement,Moderate,35562.3,6275.7,41838.0
+Suzuki,WagonR,2018,Petrol,Tire Wear,Tire Rotation,Minor,11006.65,1942.35,12949.0
+Suzuki,Cultus,2014,Petrol,Brake Wear,Brake Replacement,Moderate,16885.25,2979.75,19865.0
+Audi,e-tron,2022,Electric,Unusual Noise,Belt Replacement,Minor,10308.8,1819.2,12128.0
+Toyota,Fortuner,2013,Diesel,Exhaust Issues,Exhaust System Repair,Minor,3820.75,674.25,4495.0
+Changan,Alsvin,2020,Petrol,Flickering Lights,Headlight Replacement,Minor,6157.4,1086.6,7244.0
+Toyota,Yaris,2018,Petrol,Check Engine Light,Diagnostic Scan And Repairs,Moderate,24332.1,4293.9,28626.0
+Kia,Picanto,2012,Petrol,Transmission Issues,Transmission Fluid Change,Minor,7163.8,1264.2,8428.0
+Hyundai,Tucson,2024,Petrol,Transmission Issues,Transmission Fluid Replacement,Moderate,26469.0,4671.0,31140.0
+Honda,Vezel,2013,Hybrid,Misaligned Wheels,Wheel Alignment,Minor,3540.25,624.75,4165.0
+Honda,Civic,2019,Petrol,Poor Fuel Economy,Fuel System Cleaning,Minor,5132.3,905.7,6038.0
+Toyota,Prius,2020,Hybrid,Tire Damage,Tire Replacement,Moderate,41236.05,7276.95,48513.0
+Toyota,Hilux,2018,Diesel,Flickering Lights,Headlight Replacement,Minor,6967.45,1229.55,8197.0
+MG,ZS EV,2021,Electric,Steering Issues,Power Steering Service,Minor,4631.65,817.35,5449.0
+Changan,Alsvin,2024,Petrol,Poor Acceleration,Spark Plug Replacement,Minor,11389.15,2009.85,13399.0
+Audi,e-tron,2022,Electric,Dead Battery,Battery Replacement,Moderate,39642.3,6995.7,46638.0
+Suzuki,WagonR,2014,Petrol,Rough Idling,Fuel Injector Cleaning,Moderate,38430.2,6781.8,45212.0
+Hyundai,Tucson,2021,Petrol,Ac Not Cooling,Ac Repair,Moderate,24791.1,4374.9,29166.0
+MG,ZS EV,2020,Electric,Unusual Noise,Belt Replacement,Moderate,41372.05,7300.95,48673.0
+Suzuki,Mehran,2019,Petrol,Steering Issues,Suspension Adjustment,Moderate,40431.1,7134.9,47566.0
+Suzuki,Cultus,2024,Petrol,Misaligned Wheels,Wheel Alignment,Minor,7341.45,1295.55,8637.0
+Hyundai,Tucson,2020,Petrol,Streaky Wipers,Wiper Replacement,Minor,4204.95,742.05,4947.0
+Honda,Vezel,2015,Hybrid,Transmission Issues,Transmission Fluid Change,Severe,54819.9,9674.1,64494.0
+Changan,Alsvin,2021,Petrol,Oil Leak,Oil Seal Replacement,Moderate,42407.35,7483.65,49891.0
+Suzuki,WagonR,2020,Petrol,Tire Damage,Tire Replacement,Minor,10224.65,1804.35,12029.0
+Hyundai,Elantra,2022,Petrol,Check Engine Light,Diagnostic Scan And Repairs,Moderate,25392.9,4481.1,29874.0
+Toyota,Corolla,2011,Petrol,Exhaust Issues,Exhaust Repair,Severe,116013.1,20472.9,136486.0
+Suzuki,Mehran,2011,Petrol,Misaligned Wheels,Wheel Alignment,Minor,9746.1,1719.9,11466.0
+Suzuki,Mehran,2012,Petrol,Sticking Clutch,Clutch Repair,Minor,11806.5,2083.5,13890.0
+Changan,Alsvin,2024,Petrol,Transmission Issues,Transmission Fluid Change,Severe,47976.55,8466.45,56443.0
+Kia,Sportage,2017,Petrol,Engine Overheating,Radiator Repair,Minor,6585.8,1162.2,7748.0
+Honda,City,2021,Petrol,Brake Wear,Brake Pad Replacement,Minor,10447.35,1843.65,12291.0
+Toyota,Hilux,2024,Diesel,Engine Misfiring,Diagnostic Scan,Severe,83629.8,14758.2,98388.0
+MG,HS,2023,Petrol,Check Engine Light,Diagnostic Scan,Moderate,14730.5,2599.5,17330.0
+Toyota,Prius,2015,Hybrid,Engine Overheating,Antifreeze Replacement,Severe,123485.45,21791.55,145277.0
+Changan,Alsvin,2022,Petrol,Poor Fuel Economy,Fuel Filter Replacement,Minor,9225.05,1627.95,10853.0
+Honda,Civic,2013,Petrol,Fluid Leak,Fluid Replacement,Minor,10364.9,1829.1,12194.0
+Toyota,Hilux,2021,Diesel,Oil Leak,Oil Seal Replacement,Moderate,27564.65,4864.35,32429.0
+Honda,Civic,2010,Petrol,Engine Misfiring,Spark Plug Replacement,Minor,6193.1,1092.9,7286.0
+Hyundai,Tucson,2016,Petrol,Misaligned Wheels,Wheel Alignment,Minor,4865.4,858.6,5724.0
+Honda,City,2016,Petrol,Unusual Noise,Differential Repair,Minor,10243.35,1807.65,12051.0
+Toyota,Corolla,2024,Petrol,Poor Fuel Economy,Fuel System Cleaning,Minor,3448.45,608.55,4057.0
+MG,HS,2021,Petrol,Exhaust Issues,Exhaust Repair,Severe,53184.5,9385.5,62570.0
+Toyota,Prius,2013,Hybrid,Headlight Issues,Headlight Restoration,Minor,11463.95,2023.05,13487.0
+Honda,BR-V,2019,Petrol,Ac Not Cooling,Ac Repair,Severe,67580.1,11925.9,79506.0
+MG,ZS EV,2023,Electric,Tire Wear,Tire Rotation And Balancing,Minor,4823.75,851.25,5675.0
+Kia,Sportage,2024,Petrol,Engine Overheating,Radiator Replacement,Minor,6314.65,1114.35,7429.0
+Suzuki,WagonR,2015,Petrol,Engine Overheating,Radiator Replacement,Severe,119062.05,21010.95,140073.0
+MG,ZS EV,2024,Electric,Brake Wear,Brake Pad Replacement,Severe,84231.6,14864.4,99096.0
+Kia,Sportage,2024,Petrol,Headlight Issues,Headlight Restoration,Minor,4153.1,732.9,4886.0
+Toyota,Hilux,2014,Diesel,Body Damage,Body Repair,Minor,6386.9,1127.1,7514.0
+Suzuki,WagonR,2023,Petrol,Brake Wear,Brake Replacement,Severe,69837.7,12324.3,82162.0
+Hyundai,Elantra,2018,Petrol,Exhaust Issues,Exhaust System Repair,Severe,79390.85,14010.15,93401.0
+Kia,Sportage,2014,Petrol,Poor Fuel Economy,Fuel System Cleaning,Minor,10187.25,1797.75,11985.0
+Honda,BR-V,2023,Petrol,Tire Wear,Tire Rotation,Minor,7736.7,1365.3,9102.0
+MG,HS,2023,Petrol,Warning Lights,Inspection Service,Minor,4998.0,882.0,5880.0
+Hyundai,Elantra,2013,Petrol,Engine Overheating,Antifreeze Replacement,Severe,104134.35,18376.65,122511.0
+Suzuki,Mehran,2019,Petrol,Exhaust Issues,Exhaust System Repair,Minor,6207.55,1095.45,7303.0
+Toyota,Fortuner,2013,Diesel,Exhaust Issues,Exhaust System Repair,Moderate,33694.85,5946.15,39641.0
+Toyota,Yaris,2021,Petrol,Tire Damage,Tire Replacement,Moderate,17111.35,3019.65,20131.0
+Hyundai,Tucson,2010,Petrol,Misaligned Wheels,Wheel Alignment,Minor,9962.85,1758.15,11721.0
+Suzuki,Alto,2016,Petrol,Poor Acceleration,Spark Plug Replacement,Minor,10226.35,1804.65,12031.0
+Honda,BR-V,2018,Petrol,Oil Leak,Oil Seal Replacement,Minor,12085.3,2132.7,14218.0
+Hyundai,Elantra,2012,Petrol,Engine Overheating,Radiator Repair,Minor,7632.15,1346.85,8979.0
+MG,HS,2021,Petrol,Misaligned Wheels,Wheel Alignment,Minor,4465.9,788.1,5254.0
+Toyota,Hilux,2022,Diesel,Battery Drainage,Battery Replacement,Minor,5691.6,1004.4,6696.0
+Changan,Alsvin,2024,Petrol,Exhaust Issues,Exhaust System Repair,Moderate,13099.35,2311.65,15411.0
+Suzuki,WagonR,2021,Petrol,Transmission Issues,Transmission Fluid Change,Moderate,28541.3,5036.7,33578.0
+Changan,Alsvin,2020,Petrol,Engine Overheating,Antifreeze Replacement,Moderate,27382.75,4832.25,32215.0
+Suzuki,WagonR,2015,Petrol,Oil Leak,Oil Seal Replacement,Minor,3100.8,547.2,3648.0
+Toyota,Prius,2015,Hybrid,Poor Acceleration,Engine Filter Replacement,Moderate,40198.2,7093.8,47292.0
+Hyundai,Elantra,2020,Petrol,Brake Wear,Inspect Pads/Rotors; Replace If Worn.,Severe,48975.3,8642.7,57618.0
+Suzuki,Mehran,2019,Petrol,Dents And Scratches,Body Repair And Repaint,Minor,8868.05,1564.95,10433.0
+Toyota,Corolla,2016,Petrol,Oil Leak,Oil Replacement,Moderate,15504.0,2736.0,18240.0
+Hyundai,Tucson,2020,Petrol,Poor Acceleration,Engine Filter Replacement,Moderate,40632.55,7170.45,47803.0
+Hyundai,Tucson,2020,Petrol,Transmission Issues,Transmission Fluid Change,Minor,12003.7,2118.3,14122.0
+Kia,Sportage,2011,Petrol,Misaligned Wheels,Tire Alignment,Minor,2669.0,471.0,3140.0
+Kia,Picanto,2017,Petrol,Tire Wear,Tire Rotation And Balancing,Minor,6741.35,1189.65,7931.0
+Honda,BR-V,2023,Petrol,Oil Leak,Oil Seal Replacement,Moderate,16139.8,2848.2,18988.0
+Toyota,Yaris,2015,Petrol,Engine Misfiring,Diagnostic Scan,Severe,49756.45,8780.55,58537.0
+Toyota,Hilux,2023,Diesel,Misaligned Wheels,Wheel Alignment,Minor,12578.3,2219.7,14798.0
+Suzuki,Mehran,2013,Petrol,Transmission Issues,Transmission Fluid Change,Minor,2598.45,458.55,3057.0
+MG,ZS EV,2021,Electric,Brake Wear,Brake Pad Replacement,Minor,6024.8,1063.2,7088.0
+Honda,Vezel,2017,Hybrid,Tire Wear,Tire Rotation And Balancing,Minor,7681.45,1355.55,9037.0
+Toyota,Prius,2023,Hybrid,Unusual Noise,Differential Repair,Minor,12115.05,2137.95,14253.0
+Honda,Civic,2012,Petrol,Dents And Scratches,Body Repair And Repaint,Minor,3746.8,661.2,4408.0
+MG,ZS EV,2023,Electric,Unusual Noise,Belt Replacement,Minor,11168.15,1970.85,13139.0
+Suzuki,Mehran,2019,Petrol,Exhaust Issues,Exhaust System Repair,Minor,5986.55,1056.45,7043.0
+Honda,Vezel,2024,Hybrid,Dead Battery,Battery Replacement,Minor,11471.6,2024.4,13496.0
+Honda,City,2023,Petrol,Misaligned Wheels,Wheel Alignment,Minor,5746.85,1014.15,6761.0
+Honda,Vezel,2020,Hybrid,Engine Overheating,Check Coolant Level; Flush Radiator; Replace Thermostat.,Moderate,33433.05,5899.95,39333.0
+Suzuki,Alto,2013,Petrol,Headlight Issues,Headlight Restoration,Minor,10849.4,1914.6,12764.0
+MG,HS,2020,Petrol,Flickering Lights,Headlight Replacement,Minor,8097.95,1429.05,9527.0
+MG,ZS EV,2024,Electric,Misaligned Wheels,Tire Alignment,Minor,6986.15,1232.85,8219.0
+Honda,BR-V,2017,Petrol,Misaligned Wheels,Wheel Alignment,Minor,11970.55,2112.45,14083.0
+Kia,Picanto,2017,Petrol,Brake Wear,Brake Replacement,Severe,44014.7,7767.3,51782.0
+MG,ZS EV,2023,Electric,Battery Drainage,Battery Replacement,Minor,6838.25,1206.75,8045.0
+Kia,Picanto,2019,Petrol,Poor Fuel Economy,Fuel System Cleaning,Minor,4528.8,799.2,5328.0
+Suzuki,Mehran,2015,Petrol,Headlight Issues,Headlight Restoration,Moderate,28863.45,5093.55,33957.0
+Honda,Vezel,2016,Hybrid,Brake Wear,Brake Pad Replacement,Moderate,32768.35,5782.65,38551.0
+Honda,Vezel,2015,Hybrid,Body Damage,Body Repair,Minor,6325.7,1116.3,7442.0
+Toyota,Prius,2018,Hybrid,Dents And Scratches,Body Repair And Repaint,Minor,5190.95,916.05,6107.0
+Hyundai,Tucson,2012,Petrol,Poor Fuel Economy,Fuel System Cleaning,Minor,3954.2,697.8,4652.0
+MG,ZS EV,2023,Electric,Dead Battery,Battery Replacement,Minor,3127.15,551.85,3679.0
+MG,ZS EV,2021,Electric,Dead Battery,Battery Health Check & Module Replacement,Moderate,21726.85,3834.15,25561.0
+Honda,Civic,2012,Petrol,Headlight Issues,Headlight Restoration,Minor,9122.2,1609.8,10732.0
+Suzuki,WagonR,2019,Petrol,Fluid Leak,Brake Fluid Replacement,Minor,8259.45,1457.55,9717.0
+Changan,Alsvin,2024,Petrol,Headlight Issues,Headlight Restoration,Minor,6329.1,1116.9,7446.0
+Suzuki,WagonR,2021,Petrol,Flickering Lights,Headlight Replacement,Minor,5685.65,1003.35,6689.0
+MG,ZS EV,2023,Electric,Tire Wear,Tire Rotation And Balancing,Minor,3423.8,604.2,4028.0
+MG,HS,2022,Petrol,Steering Issues,Suspension Adjustment,Moderate,31881.8,5626.2,37508.0
+Honda,City,2016,Petrol,Headlight Issues,Headlight Restoration,Minor,3652.45,644.55,4297.0
+Honda,Vezel,2023,Hybrid,Engine Overheating,Radiator Repair,Moderate,42312.15,7466.85,49779.0
+Toyota,Prius,2024,Hybrid,Exhaust Issues,Exhaust System Repair,Severe,52987.3,9350.7,62338.0
+Suzuki,Cultus,2018,Petrol,Misaligned Wheels,Wheel Alignment,Minor,5032.85,888.15,5921.0
+Toyota,Hilux,2020,Diesel,Engine Overheating,Radiator Repair,Moderate,32543.95,5743.05,38287.0
+Hyundai,Elantra,2021,Petrol,Brake Wear,Brake Pad Replacement,Moderate,38932.55,6870.45,45803.0
+Suzuki,Alto,2016,Petrol,Oil Leak,Oil Replacement,Moderate,20171.35,3559.65,23731.0
+Toyota,Hilux,2018,Diesel,Headlight Issues,Headlight Restoration,Moderate,34772.65,6136.35,40909.0
+Toyota,Prius,2021,Hybrid,Engine Overheating,Radiator Repair,Moderate,37539.4,6624.6,44164.0
+Honda,BR-V,2019,Petrol,Brake Wear,Brake Pad Replacement,Moderate,19839.0,3501.0,23340.0
+MG,ZS EV,2024,Electric,Unusual Noise,Belt Replacement,Moderate,36033.2,6358.8,42392.0
+Toyota,Hilux,2013,Diesel,Exhaust Issues,Exhaust System Repair,Moderate,23091.95,4075.05,27167.0
+Toyota,Hilux,2023,Diesel,Unusual Noise,Differential Repair,Moderate,34663.85,6117.15,40781.0
+Hyundai,Tucson,2017,Petrol,Dents And Scratches,Body Repair And Repaint,Minor,10561.25,1863.75,12425.0
+Honda,Civic,2015,Petrol,Tire Damage,Tire Replacement,Moderate,41298.1,7287.9,48586.0
+Toyota,Corolla,2014,Petrol,Transmission Issues,Transmission Fluid Change,Minor,4148.85,732.15,4881.0
+Honda,Civic,2022,Petrol,Dents And Scratches,Body Repair And Repaint,Minor,10445.65,1843.35,12289.0
+Suzuki,WagonR,2019,Petrol,Engine Misfiring,Spark Plug Replacement,Minor,5501.2,970.8,6472.0
+Suzuki,Mehran,2017,Petrol,Sticking Clutch,Clutch Repair,Moderate,15370.55,2712.45,18083.0
+Honda,City,2010,Petrol,Steering Issues,Suspension Adjustment,Moderate,21599.35,3811.65,25411.0
+Toyota,Prius,2023,Hybrid,Brake Wear,Brake Pad Replacement,Moderate,19980.1,3525.9,23506.0
+MG,ZS EV,2020,Electric,Unusual Noise,Belt Replacement,Minor,11738.5,2071.5,13810.0
+Toyota,Hilux,2010,Diesel,Engine Misfiring,Spark Plug Replacement,Moderate,31059.0,5481.0,36540.0
+Honda,Vezel,2017,Hybrid,Poor Fuel Economy,Fuel System Cleaning,Minor,11101.85,1959.15,13061.0
+Kia,Sportage,2013,Petrol,Transmission Issues,Transmission Fluid Change,Moderate,34963.05,6169.95,41133.0
+Suzuki,Alto,2018,Petrol,Unusual Noise,Belt Replacement,Minor,6289.15,1109.85,7399.0
+Kia,Sportage,2023,Petrol,Exhaust Issues,Exhaust Repair,Minor,10239.95,1807.05,12047.0
+Suzuki,Mehran,2019,Petrol,Transmission Issues,Transmission Service,Severe,71878.55,12684.45,84563.0
+Audi,e-tron,2019,Electric,Headlight Issues,Headlight Restoration,Moderate,41833.6,7382.4,49216.0
+Suzuki,Mehran,2012,Petrol,Oil Leak,Oil Seal Replacement,Minor,11430.8,2017.2,13448.0
+Toyota,Prius,2018,Hybrid,Headlight Issues,Headlight Restoration,Minor,8130.25,1434.75,9565.0
+Suzuki,Cultus,2020,Petrol,Headlight Issues,Headlight Restoration,Minor,12289.3,2168.7,14458.0
+Honda,City,2023,Petrol,Engine Misfiring,Timing Belt Replacement,Minor,9498.75,1676.25,11175.0
+Honda,Vezel,2018,Hybrid,Warning Lights,Inspection Service,Moderate,22998.45,4058.55,27057.0
+Suzuki,Cultus,2013,Petrol,Brake Wear,Brake Replacement,Severe,110401.4,19482.6,129884.0
+Hyundai,Tucson,2020,Petrol,Brake Wear,Inspect Pads/Rotors; Replace If Worn.,Minor,8798.35,1552.65,10351.0
+Toyota,Corolla,2013,Petrol,Exhaust Issues,Exhaust System Repair,Minor,5956.8,1051.2,7008.0
+MG,HS,2021,Petrol,Headlight Issues,Headlight Restoration,Minor,9156.2,1615.8,10772.0
+Toyota,Corolla,2017,Petrol,Tire Damage,Tire Replacement,Minor,11498.8,2029.2,13528.0
+Toyota,Corolla,2011,Petrol,Headlight Issues,Headlight Restoration,Minor,8634.3,1523.7,10158.0
+Suzuki,Alto,2018,Petrol,Headlight Issues,Headlight Restoration,Minor,3460.35,610.65,4071.0
+Honda,Civic,2022,Petrol,Ac Not Cooling,Ac Repair,Severe,107687.35,19003.65,126691.0
+Honda,BR-V,2023,Petrol,Poor Fuel Economy,Fuel System Cleaning,Minor,7303.2,1288.8,8592.0
+Suzuki,Cultus,2015,Petrol,Headlight Issues,Headlight Restoration,Moderate,40944.5,7225.5,48170.0
+Hyundai,Elantra,2018,Petrol,Flickering Lights,Headlight Replacement,Minor,10841.75,1913.25,12755.0
+Honda,Civic,2017,Petrol,Engine Misfiring,Diagnostic Scan,Severe,66677.4,11766.6,78444.0
+Honda,BR-V,2024,Petrol,Tire Wear,Tire Rotation,Minor,5502.9,971.1,6474.0
+Honda,Civic,2024,Petrol,Exhaust Issues,Exhaust System Repair,Severe,109491.05,19321.95,128813.0
+Toyota,Prius,2016,Hybrid,Oil Leak,Oil Seal Replacement,Moderate,13445.3,2372.7,15818.0
+Honda,BR-V,2022,Petrol,Exhaust Issues,Exhaust System Repair,Moderate,31253.65,5515.35,36769.0
+Suzuki,Mehran,2019,Petrol,Brake Wear,Brake Replacement,Minor,6092.8,1075.2,7168.0
+Suzuki,Mehran,2010,Petrol,Poor Fuel Economy,Fuel System Cleaning,Minor,4516.9,797.1,5314.0
+MG,HS,2023,Petrol,Oil Leak,Oil Replacement,Minor,3339.65,589.35,3929.0
+MG,ZS EV,2021,Electric,Headlight Issues,Headlight Restoration,Minor,2966.5,523.5,3490.0
+Toyota,Hilux,2012,Diesel,Check Engine Light,Diagnostic Scan And Repairs,Moderate,28643.3,5054.7,33698.0
+Toyota,Yaris,2020,Petrol,Exhaust Issues,Exhaust System Repair,Minor,6040.1,1065.9,7106.0
+Kia,Sportage,2023,Petrol,Battery Drainage,Battery Replacement,Moderate,39635.5,6994.5,46630.0
+Toyota,Prius,2011,Hybrid,Tire Wear,Tire Rotation,Minor,6826.35,1204.65,8031.0
+Suzuki,Alto,2014,Petrol,Engine Overheating,Radiator Replacement,Moderate,24292.15,4286.85,28579.0
+Suzuki,Mehran,2019,Petrol,Dents And Scratches,Body Repair And Repaint,Minor,6902.85,1218.15,8121.0
+Hyundai,Tucson,2014,Petrol,Headlight Issues,Headlight Restoration,Minor,10857.05,1915.95,12773.0
+Kia,Sportage,2014,Petrol,Unusual Noise,Differential Repair,Moderate,41641.5,7348.5,48990.0
+Suzuki,Alto,2013,Petrol,Ac Not Cooling,Ac Repair,Severe,107367.75,18947.25,126315.0
+Toyota,Corolla,2014,Petrol,Engine Misfiring,Spark Plug Replacement,Severe,88289.5,15580.5,103870.0
+Toyota,Corolla,2012,Petrol,Check Engine Light,Diagnostic Scan And Repairs,Moderate,31835.9,5618.1,37454.0
+Kia,Picanto,2021,Petrol,Misaligned Wheels,Wheel Alignment,Minor,8534.0,1506.0,10040.0
+Suzuki,Alto,2010,Petrol,Ac Not Cooling,Ac Repair,Severe,102362.95,18064.05,120427.0
+Suzuki,WagonR,2014,Petrol,Dead Battery,Battery Replacement,Moderate,37213.0,6567.0,43780.0
+Hyundai,Elantra,2022,Petrol,Ac Not Cooling,Ac Repair,Moderate,27324.95,4822.05,32147.0
+Suzuki,Mehran,2018,Petrol,Engine Misfiring,Spark Plug Replacement,Minor,2755.7,486.3,3242.0
+Kia,Sportage,2022,Petrol,Engine Misfiring,Spark Plug Replacement,Minor,11347.5,2002.5,13350.0
+Toyota,Yaris,2018,Petrol,Brake Wear,Brake Replacement,Moderate,15724.15,2774.85,18499.0
+Suzuki,WagonR,2023,Petrol,Headlight Issues,Headlight Restoration,Moderate,41548.0,7332.0,48880.0
+Toyota,Yaris,2012,Petrol,Brake Wear,Inspect Pads/Rotors; Replace If Worn.,Moderate,14021.6,2474.4,16496.0
+Hyundai,Tucson,2010,Petrol,Engine Overheating,Radiator Replacement,Moderate,38389.4,6774.6,45164.0
+Changan,Alsvin,2020,Petrol,Sticking Clutch,Clutch Repair,Moderate,13228.55,2334.45,15563.0
+Changan,Alsvin,2022,Petrol,Headlight Issues,Headlight Restoration,Moderate,21359.65,3769.35,25129.0
+Toyota,Prius,2010,Hybrid,Battery Drainage,Battery Replacement,Moderate,35804.55,6318.45,42123.0
+Kia,Picanto,2017,Petrol,Brake Wear,Brake Replacement,Moderate,13228.55,2334.45,15563.0
+Toyota,Corolla,2022,Petrol,Misaligned Wheels,Wheel Alignment,Minor,12172.85,2148.15,14321.0
+Toyota,Fortuner,2016,Diesel,Brake Wear,Inspect Pads/Rotors; Replace If Worn.,Severe,111942.45,19754.55,131697.0
+MG,HS,2024,Petrol,Check Engine Light,Diagnostic Scan And Repairs,Moderate,13573.65,2395.35,15969.0
+Suzuki,Alto,2017,Petrol,Engine Misfiring,Spark Plug Replacement,Minor,4469.3,788.7,5258.0
+Suzuki,Cultus,2021,Petrol,Transmission Issues,Transmission Fluid Replacement,Moderate,25613.9,4520.1,30134.0
+Toyota,Corolla,2015,Petrol,Transmission Issues,Transmission Fluid Replacement,Minor,8695.5,1534.5,10230.0
+Suzuki,Alto,2021,Petrol,Oil Leak,Oil Replacement,Moderate,37745.1,6660.9,44406.0
+Suzuki,Mehran,2019,Petrol,Unusual Noise,Differential Repair,Moderate,15214.15,2684.85,17899.0
+Honda,Vezel,2024,Hybrid,Engine Misfiring,Spark Plug Replacement,Minor,6187.15,1091.85,7279.0
+Toyota,Prius,2024,Hybrid,Sticking Clutch,Clutch Repair,Severe,55888.35,9862.65,65751.0
+MG,HS,2020,Petrol,Misaligned Wheels,Wheel Alignment,Minor,11301.6,1994.4,13296.0
+Changan,Alsvin,2021,Petrol,Exhaust Issues,Exhaust System Repair,Severe,117438.55,20724.45,138163.0
+Toyota,Hilux,2019,Diesel,Transmission Issues,Transmission Fluid Change,Moderate,17680.0,3120.0,20800.0
+Toyota,Yaris,2013,Petrol,Steering Issues,Suspension Adjustment,Minor,11249.75,1985.25,13235.0
+Toyota,Hilux,2022,Diesel,Headlight Issues,Headlight Restoration,Minor,10083.55,1779.45,11863.0
+Honda,Vezel,2015,Hybrid,Exhaust Issues,Exhaust System Repair,Moderate,33019.95,5827.05,38847.0
+Toyota,Yaris,2017,Petrol,Transmission Issues,Transmission Fluid Replacement,Moderate,15895.85,2805.15,18701.0
+Kia,Sportage,2014,Petrol,Fluid Leak,Brake Fluid Replacement,Minor,9581.2,1690.8,11272.0
+Toyota,Prius,2012,Hybrid,Brake Wear,Brake Pad Replacement,Severe,89049.4,15714.6,104764.0
+Honda,BR-V,2020,Petrol,Dead Battery,Battery Replacement,Minor,2612.05,460.95,3073.0
+Honda,Civic,2013,Petrol,Engine Overheating,Antifreeze Replacement,Severe,70057.0,12363.0,82420.0
+MG,ZS EV,2022,Electric,Check Engine Light,Diagnostic Scan And Repairs,Moderate,21519.45,3797.55,25317.0
+Hyundai,Elantra,2012,Petrol,Tire Wear,Tire Rotation And Balancing,Minor,3649.05,643.95,4293.0
+Suzuki,WagonR,2016,Petrol,Headlight Issues,Headlight Restoration,Moderate,30883.9,5450.1,36334.0
+MG,HS,2023,Petrol,Engine Misfiring,Spark Plug Replacement,Severe,71807.15,12671.85,84479.0
+Honda,City,2016,Petrol,Misaligned Wheels,Wheel Alignment,Minor,6239.0,1101.0,7340.0
+MG,HS,2021,Petrol,Engine Misfiring,Diagnostic Scan,Severe,99230.7,17511.3,116742.0
+Hyundai,Elantra,2021,Petrol,Headlight Issues,Headlight Restoration,Minor,8822.15,1556.85,10379.0
+Toyota,Prius,2013,Hybrid,Fluid Leak,Brake Fluid Replacement,Minor,8376.75,1478.25,9855.0
+Suzuki,Alto,2015,Petrol,Transmission Issues,Transmission Fluid Change,Minor,5156.95,910.05,6067.0
+Toyota,Yaris,2021,Petrol,Brake Wear,Brake Pad Replacement,Severe,50870.8,8977.2,59848.0
+Honda,BR-V,2022,Petrol,Ac Not Cooling,Ac Repair,Moderate,19558.5,3451.5,23010.0
+Kia,Sportage,2012,Petrol,Check Engine Light,Diagnostic Scan,Minor,11984.15,2114.85,14099.0
+Toyota,Yaris,2015,Petrol,Misaligned Wheels,Wheel Alignment,Minor,7536.95,1330.05,8867.0
+Suzuki,WagonR,2021,Petrol,Brake Wear,Brake Pad Replacement,Minor,8795.8,1552.2,10348.0
+Changan,Alsvin,2023,Petrol,Engine Overheating,Radiator Replacement,Minor,5068.55,894.45,5963.0
+Honda,BR-V,2020,Petrol,Body Damage,Body Repair,Minor,2715.75,479.25,3195.0
+Suzuki,Mehran,2019,Petrol,Poor Fuel Economy,Fuel System Cleaning,Minor,2872.15,506.85,3379.0
+Toyota,Yaris,2016,Petrol,Steering Issues,Power Steering Service,Minor,4028.15,710.85,4739.0
+Suzuki,Alto,2018,Petrol,Fluid Leak,Brake Fluid Replacement,Minor,4023.05,709.95,4733.0
+MG,ZS EV,2020,Electric,Unusual Noise,Belt Replacement,Moderate,22253.85,3927.15,26181.0
+Suzuki,WagonR,2017,Petrol,Dents And Scratches,Body Repair And Repaint,Minor,10471.15,1847.85,12319.0
+Honda,Vezel,2016,Hybrid,Unusual Noise,Differential Repair,Moderate,22944.9,4049.1,26994.0
+Toyota,Yaris,2015,Petrol,Unusual Noise,Differential Repair,Moderate,28606.75,5048.25,33655.0
+Honda,BR-V,2017,Petrol,Tire Wear,Tire Rotation,Minor,10854.5,1915.5,12770.0
+Kia,Sportage,2015,Petrol,Battery Drainage,Battery Replacement,Minor,9457.95,1669.05,11127.0
+Changan,Alsvin,2024,Petrol,Engine Overheating,Radiator Repair,Moderate,28230.2,4981.8,33212.0
+Toyota,Corolla,2011,Petrol,Poor Acceleration,Engine Filter Replacement,Moderate,23095.35,4075.65,27171.0
+Suzuki,Alto,2010,Petrol,Oil Leak,Oil Filter Replacement,Moderate,32818.5,5791.5,38610.0
+Suzuki,WagonR,2022,Petrol,Oil Leak,Oil Filter Replacement,Moderate,26497.9,4676.1,31174.0
+MG,HS,2021,Petrol,Engine Overheating,Cooling System Flush,Moderate,16121.1,2844.9,18966.0
+MG,HS,2019,Petrol,Warning Lights,Inspection Service,Moderate,42330.0,7470.0,49800.0
+Honda,Vezel,2019,Hybrid,Steering Issues,Suspension Adjustment,Severe,122320.95,21586.05,143907.0
+Honda,Vezel,2020,Hybrid,Tire Wear,Tire Rotation,Minor,3048.95,538.05,3587.0
+Kia,Sportage,2017,Petrol,Engine Overheating,Cooling System Flush,Moderate,40015.45,7061.55,47077.0
+Suzuki,Mehran,2012,Petrol,Engine Overheating,Cooling System Flush,Severe,123799.1,21846.9,145646.0
+MG,ZS EV,2021,Electric,Headlight Issues,Headlight Restoration,Moderate,18410.15,3248.85,21659.0
+Toyota,Prius,2019,Hybrid,Headlight Issues,Headlight Restoration,Moderate,15339.1,2706.9,18046.0
+Toyota,Prius,2010,Hybrid,Engine Overheating,Cooling System Flush,Severe,113012.6,19943.4,132956.0
+Honda,City,2018,Petrol,Brake Wear,Brake Pad Replacement,Severe,69787.55,12315.45,82103.0
+Suzuki,Alto,2022,Petrol,Body Damage,Body Repair,Minor,11250.6,1985.4,13236.0
+Suzuki,Mehran,2019,Petrol,Warning Lights,Inspection Service,Moderate,21469.3,3788.7,25258.0
+Hyundai,Tucson,2010,Petrol,Tire Wear,Tire Rotation,Minor,5605.75,989.25,6595.0
+Suzuki,Cultus,2012,Petrol,Oil Leak,Oil Filter Replacement,Minor,9365.3,1652.7,11018.0
+Honda,Vezel,2017,Hybrid,Exhaust Issues,Exhaust System Repair,Moderate,24956.85,4404.15,29361.0
+Toyota,Yaris,2023,Petrol,Engine Overheating,Radiator Replacement,Moderate,20560.65,3628.35,24189.0
+Toyota,Prius,2012,Hybrid,Flickering Lights,Headlight Replacement,Minor,12310.55,2172.45,14483.0
+Toyota,Fortuner,2022,Diesel,Oil Leak,Oil Replacement,Minor,6748.15,1190.85,7939.0
+Toyota,Hilux,2013,Diesel,Misaligned Wheels,Wheel Alignment,Minor,10974.35,1936.65,12911.0
+Hyundai,Tucson,2017,Petrol,Warning Lights,Inspection Service,Minor,9523.4,1680.6,11204.0
+Toyota,Fortuner,2017,Diesel,Unusual Noise,Differential Repair,Minor,6662.3,1175.7,7838.0
+Honda,BR-V,2022,Petrol,Sticking Clutch,Clutch Repair,Severe,91482.95,16144.05,107627.0
+Honda,Civic,2022,Petrol,Unusual Noise,Differential Repair,Moderate,38782.95,6844.05,45627.0
+Kia,Sportage,2015,Petrol,Engine Overheating,Radiator Replacement,Severe,95818.8,16909.2,112728.0
+MG,ZS EV,2022,Electric,Battery Drainage,Battery Replacement,Moderate,25408.2,4483.8,29892.0
+Hyundai,Tucson,2023,Petrol,Exhaust Issues,Exhaust System Repair,Minor,11809.9,2084.1,13894.0
+Toyota,Corolla,2010,Petrol,Oil Leak,Oil Replacement,Moderate,21408.1,3777.9,25186.0
+Suzuki,Alto,2023,Petrol,Sticking Clutch,Clutch Repair,Moderate,25440.5,4489.5,29930.0
+Toyota,Yaris,2017,Petrol,Tire Wear,Tire Rotation And Balancing,Minor,7442.6,1313.4,8756.0
+Honda,Vezel,2020,Hybrid,Brake Wear,Brake Replacement,Minor,10297.75,1817.25,12115.0
+Suzuki,Cultus,2013,Petrol,Tire Wear,Tire Rotation And Balancing,Minor,12481.4,2202.6,14684.0
+Honda,City,2021,Petrol,Engine Overheating,Check Coolant Level; Flush Radiator; Replace Thermostat.,Minor,8138.75,1436.25,9575.0
+Honda,Vezel,2023,Hybrid,Unusual Noise,Differential Repair,Minor,7285.35,1285.65,8571.0
+Toyota,Hilux,2019,Diesel,Headlight Issues,Headlight Restoration,Moderate,34160.65,6028.35,40189.0
+Hyundai,Elantra,2016,Petrol,Transmission Issues,Transmission Fluid Replacement,Minor,11809.9,2084.1,13894.0
+Suzuki,WagonR,2014,Petrol,Poor Acceleration,Spark Plug Replacement,Moderate,23128.5,4081.5,27210.0
+Suzuki,Cultus,2014,Petrol,Engine Overheating,Cooling System Flush,Minor,4054.5,715.5,4770.0
+Hyundai,Tucson,2010,Petrol,Headlight Issues,Headlight Restoration,Moderate,41277.7,7284.3,48562.0
+Honda,City,2023,Petrol,Unusual Noise,Belt Replacement,Minor,9599.9,1694.1,11294.0
+Kia,Picanto,2019,Petrol,Brake Wear,Brake Replacement,Minor,6433.65,1135.35,7569.0
+Honda,Civic,2020,Petrol,Streaky Wipers,Wiper Replacement,Minor,8789.0,1551.0,10340.0
+Toyota,Yaris,2015,Petrol,Exhaust Issues,Exhaust System Repair,Moderate,13060.25,2304.75,15365.0
+Changan,Alsvin,2023,Petrol,Flickering Lights,Headlight Replacement,Minor,11082.3,1955.7,13038.0
+Hyundai,Elantra,2018,Petrol,Exhaust Issues,Exhaust System Repair,Moderate,24207.15,4271.85,28479.0
+Kia,Picanto,2018,Petrol,Transmission Issues,Transmission Fluid Replacement,Moderate,39716.25,7008.75,46725.0
+Toyota,Yaris,2017,Petrol,Poor Acceleration,Engine Filter Replacement,Moderate,39322.7,6939.3,46262.0
+Honda,Vezel,2014,Hybrid,Engine Misfiring,Timing Belt Replacement,Minor,7176.55,1266.45,8443.0
+Toyota,Hilux,2010,Diesel,Steering Issues,Suspension Adjustment,Severe,50881.0,8979.0,59860.0
+Suzuki,Cultus,2018,Petrol,Exhaust Issues,Exhaust System Repair,Minor,5022.65,886.35,5909.0
+MG,ZS EV,2023,Electric,Steering Issues,Power Steering Service,Minor,12517.1,2208.9,14726.0
+Suzuki,WagonR,2017,Petrol,Engine Overheating,Antifreeze Replacement,Minor,5656.75,998.25,6655.0
+MG,ZS EV,2024,Electric,Misaligned Wheels,Wheel Alignment,Minor,11049.15,1949.85,12999.0
+Honda,Civic,2012,Petrol,Engine Misfiring,Diagnostic Scan,Severe,57159.1,10086.9,67246.0

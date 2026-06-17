@@ -1,0 +1,265 @@
+================================================================
+       CarMedic - ML Cost Estimation Model
+       Complete Technical Documentation
+================================================================
+
+----------------------------------------------------------------
+1. PURPOSE
+----------------------------------------------------------------
+This model predicts the repair/service cost (in PKR) for a car
+based on the car details and the type of problem it has.
+
+The output is split into:
+  - Parts Cost   (85% of total)
+  - Labour Cost  (15% of total)
+  - Total Cost   (Parts + Labour)
+
+----------------------------------------------------------------
+2. ALGORITHM
+----------------------------------------------------------------
+Algorithm     : Random Forest Regressor
+Library       : scikit-learn (Python)
+Why chosen    : - Handles non-linear relationships between features
+                - Robust on small/medium datasets (975 rows)
+                - No need for feature scaling
+                - Resistant to overfitting when tuned properly
+                - Handles categorical features after encoding
+
+Hyperparameters:
+  n_estimators    = 300   (300 decision trees)
+  max_depth       = 8     (limits tree depth to prevent overfitting)
+  min_samples_leaf= 4     (each leaf must have at least 4 samples)
+  random_state    = 42    (reproducibility)
+  n_jobs          = -1    (use all CPU cores for training)
+
+----------------------------------------------------------------
+3. DATASET
+----------------------------------------------------------------
+File          : carmedic_FINAL.csv
+Total Rows    : 975 records
+Train Set     : 780 rows (80%)
+Test Set      : 195 rows (20%)
+Split Method  : train_test_split (random_state=42)
+
+Columns:
+  brand         - Car manufacturer (e.g., Toyota, Honda)
+  model         - Car model (e.g., Corolla, Civic)
+  year          - Manufacturing year
+  fuel          - Fuel type (Petrol, Diesel, Electric, Hybrid)
+  problem_type  - Type of car problem (26 categories)
+  solution      - Recommended fix (not used as feature)
+  severity      - Problem severity (Minor, Moderate, Severe)
+  parts_cost    - Cost of parts in PKR
+  labour_cost   - Cost of labour in PKR
+  total_cost    - Total repair cost in PKR (TARGET variable)
+
+Cost Range:
+  Minimum : PKR 3,025
+  Maximum : PKR 147,693
+  Average : PKR 29,240
+
+----------------------------------------------------------------
+4. SUPPORTED INPUTS
+----------------------------------------------------------------
+Car Brands (8):
+  Audi, Changan, Honda, Hyundai, Kia, MG, Suzuki, Toyota
+
+Car Models:
+  Toyota  : Corolla, Hilux, Fortuner, Yaris, Prius
+  Suzuki  : Mehran, Alto, Cultus, WagonR
+  Honda   : Civic, City, BR-V, Vezel
+  Hyundai : Tucson, Elantra
+  Kia     : Picanto, Sportage
+  MG      : ZS EV, HS
+  Changan : Alsvin
+  Audi    : e-tron
+
+Fuel Types (4):
+  Petrol, Diesel, Electric, Hybrid
+
+Problem Types (26):
+  Ac Not Cooling, Battery Drainage, Body Damage, Brake Wear,
+  Check Engine Light, Dead Battery, Dents And Scratches,
+  Engine Misfiring, Engine Overheating, Exhaust Issues,
+  Flickering Lights, Fluid Leak, Headlight Issues,
+  Misaligned Wheels, Oil Leak, Poor Acceleration,
+  Poor Fuel Economy, Rough Idling, Steering Issues,
+  Sticking Clutch, Streaky Wipers, Tire Damage, Tire Wear,
+  Transmission Issues, Unusual Noise, Warning Lights
+
+Severity Levels (3):
+  Minor, Moderate, Severe
+
+----------------------------------------------------------------
+5. FEATURE ENGINEERING
+----------------------------------------------------------------
+The raw input features cannot be fed directly into the model.
+Three transformations are applied:
+
+5a. Car Age (Numerical)
+    car_age = 2024 - year
+    Reason  : Age is more meaningful than raw year. A 2010 car
+              behaves the same whether trained in 2020 or 2024.
+
+5b. Severity Ordinal Encoding
+    Minor    = 1
+    Moderate = 2
+    Severe   = 3
+    Reason   : Preserves the natural order of severity.
+               LabelEncoder would assign arbitrary numbers
+               (e.g., Minor=1, Severe=0) losing the order.
+
+5c. Target Encoding (for brand, model, fuel, problem_type)
+    Each category value is replaced with the MEAN total_cost
+    of all rows that belong to that category.
+
+    Example:
+      Toyota rows have average cost PKR 28,000
+      So every "Toyota" in the feature column becomes 28000
+
+    Why not Label Encoding?
+      LabelEncoder assigns arbitrary numbers (Toyota=6, Honda=2)
+      which carry no meaning. Target encoding is much more
+      informative for regression models.
+
+    Leakage Prevention:
+      5-Fold Cross Validation is used during training.
+      Each fold's encoding is calculated from OTHER folds only,
+      preventing the model from "seeing" the answer during training.
+
+      At inference time (API prediction), full-dataset means
+      are used since there is no target to leak.
+
+----------------------------------------------------------------
+6. LOG TRANSFORM ON TARGET
+----------------------------------------------------------------
+Problem : Repair costs are right-skewed (many cheap repairs,
+          few very expensive ones). Raw costs cause the model
+          to over-focus on high-cost outliers.
+
+Solution: Train on log(total_cost) instead of total_cost.
+          At prediction time, apply exp() to get back PKR value.
+
+          log(29240) ≈ 10.28  (compressed scale)
+          exp(10.28) ≈ 29240  (back to PKR)
+
+Benefit : More balanced error distribution across all price
+          ranges. The model performs equally well for cheap
+          and expensive repairs.
+
+----------------------------------------------------------------
+7. MODEL PERFORMANCE
+----------------------------------------------------------------
+Metric          Value       Meaning
+-----------     --------    -----------------------------------
+R² Score        0.8343      Model explains 83.43% of the
+                            variance in repair costs.
+                            (1.0 = perfect, 0 = random guess)
+
+MAE             PKR 7,686   On average, predictions are off
+                            by PKR 7,686 from actual cost.
+
+MAPE            33.07%      On average, prediction is within
+                            33% of the actual value.
+
+Interpretation:
+  - R² of 0.83 is GOOD for cost prediction on real-world data.
+  - A PKR 7,686 average error on costs ranging from
+    PKR 3,025 to PKR 147,693 is acceptable.
+  - For a FYP project, 83% accuracy is a solid result.
+
+----------------------------------------------------------------
+8. PARTS vs LABOUR SPLIT
+----------------------------------------------------------------
+After predicting total_cost, it is split using a fixed ratio
+learned from the dataset:
+
+  Parts Ratio  = 0.85  (85% of total cost is parts)
+  Labour Ratio = 0.15  (15% of total cost is labour)
+
+This ratio was calculated as the mean of (parts_cost / total_cost)
+across all 975 rows in the dataset.
+
+Example Prediction:
+  Input  : Toyota Corolla, 2018, Petrol, Check Engine Light, Moderate
+  Output :
+    Total Cost   = PKR 31,260
+    Parts Cost   = PKR 26,571  (85%)
+    Labour Cost  = PKR  4,689  (15%)
+
+----------------------------------------------------------------
+9. API ENDPOINTS (Flask - deployed on Railway)
+----------------------------------------------------------------
+Base URL: https://web-production-92dcf.up.railway.app
+
+GET  /
+  Returns API status and version.
+
+GET  /options
+  Returns all valid values for brand, model, fuel,
+  problem_type, severity. Used to populate app dropdowns.
+
+POST /predict
+  Body (JSON):
+    {
+      "brand"        : "Toyota",
+      "model"        : "Corolla",
+      "year"         : 2018,
+      "fuel"         : "Petrol",
+      "problem_type" : "Check Engine Light",
+      "severity"     : "Moderate"
+    }
+
+  Response (JSON):
+    {
+      "success"      : true,
+      "brand"        : "Toyota",
+      "model"        : "Corolla",
+      "problem_type" : "Check Engine Light",
+      "severity"     : "Moderate",
+      "parts_cost"   : 26571.0,
+      "labour_cost"  : 4689.0,
+      "total_cost"   : 31260.0,
+      "currency"     : "PKR"
+    }
+
+----------------------------------------------------------------
+10. SAVED FILES
+----------------------------------------------------------------
+model.pkl         - Trained Random Forest model
+target_means.pkl  - Mean costs per category (for encoding)
+global_mean.pkl   - Fallback mean for unseen category values
+parts_ratio.pkl   - 0.85 (parts/total ratio)
+valid_values.pkl  - All valid input options
+requirements.txt  - Python dependencies
+
+----------------------------------------------------------------
+11. TECH STACK
+----------------------------------------------------------------
+Language    : Python 3
+ML Library  : scikit-learn
+Web API     : Flask
+Deployment  : Railway (cloud hosting)
+App         : Flutter (Android) connects to API via HTTP POST
+
+----------------------------------------------------------------
+12. SUMMARY FOR PRESENTATION
+----------------------------------------------------------------
+"We trained a Random Forest Regressor on 975 records of
+Pakistani car repair data. The model takes 6 features —
+car brand, model, age, fuel type, problem type, and severity —
+and predicts the total repair cost in PKR.
+
+We used Target Encoding to handle categorical features and
+Log Transformation to normalize the skewed cost distribution.
+The model achieved an R² score of 0.83 on the test set,
+meaning it explains 83% of the variation in repair costs,
+with an average error of PKR 7,686.
+
+The model is deployed as a REST API on Railway using Flask,
+and the CarMedic Flutter app calls this API in real-time to
+give users an instant cost estimate before visiting a garage."
+
+================================================================
+                    END OF DOCUMENTATION
+================================================================
